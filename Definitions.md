@@ -1,10 +1,12 @@
-## DIRECTIVE 2007/46/EC OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles [Framework Directive](http://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0046&from=EN)
+## DIRECTIVE 2007/46/EC OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles [Framework Directive](http://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0046&from=EN). Article 3, Definitons.
 
-### Article 3. Definitions
+### Regulation
 
 * **regulatory act** means a separate directive or regulation or a UNECE Regulation annexed to the Revised 1958 Agreement;
 
 * **separate directive or regulation** means a directive or regulation listed in Part I of Annex IV. This term includes also their implementing acts;
+
+### TA
 
 * **type-approval** means the procedure whereby a Member State certifies that a type of vehicle, system, component or separate technical unit satisfies the relevant administrative provisions and technical requirements;
 
