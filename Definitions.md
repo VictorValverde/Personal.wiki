@@ -58,7 +58,7 @@
 
 * **original parts or equipment** means parts or equipment which are manufactured according to the specifications and production standards provided by the vehicle manufacturer for the production of parts or equipment for the assembly of the vehicle in question. This includes parts or equipment which are manufactured on the same production line as these parts or equipment. It is presumed unless the contrary is proven, that parts constitute original parts if the part manufacturer certifies that the parts match the quality of the components used for the assembly of the vehicle in question and have been manufactured according to the specifications and production standards of the vehicle manufacturer; [S](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
 
-## Stakeholders definitions
+### Stakeholders definitions
 
 * **manufacturer** means the person or body who is responsible to the approval authority for all aspects of the type-approval or authorisation process and for ensuring conformity of production. It is not essential that the person or body be directly involved in all stages of the construction of the vehicle, system, component or separate technical unit which is the subject of the approval process; [S](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
 
@@ -70,7 +70,7 @@
 
 * **technical service** means an organisation or body designated by the approval authority of a Member State as a testing laboratory to carry out tests, or as a conformity assessment body to carry out the initial assessment and other tests or inspections, on behalf of the approval authority, it being possible for the approval authority itself to carry out those functions; [S](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
 
-## Documentation definitions
+### Documentation definitions
 
 * **virtual testing method** means computer simulations including calculations which demonstrate whether a vehicle, a system, a component or a separate technical unit fulfils the technical requirements of a regulatory act. For testing purposes, a virtual method does not require the use of a physical vehicle, system, component or separate technical unit; [S](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
 
