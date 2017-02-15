@@ -66,7 +66,7 @@
 
 * **approval authority** means the authority of a Member State with competence for all aspects of the approval of a type of vehicle, system, component or separate technical unit or of the individual approval of a vehicle; for the authorisation process, for issuing and, if appropriate, withdrawing approval certificates; for acting as the contact point for the approval authorities of other Member States; for designating the technical services and for ensuring that the manufacturer meets his obligations regarding the conformity of production; [S](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
 
-* **competent authority’ in Article 42 means either the approval authority or a designated authority, or an accreditation body acting on their behalf; [S](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
+* **competent authority** in Article 42 means either the approval authority or a designated authority, or an accreditation body acting on their behalf; [S](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
 
 * **technical service** means an organisation or body designated by the approval authority of a Member State as a testing laboratory to carry out tests, or as a conformity assessment body to carry out the initial assessment and other tests or inspections, on behalf of the approval authority, it being possible for the approval authority itself to carry out those functions; [S](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
 
@@ -90,7 +90,7 @@
 
 * **index to the information package** means the document listing the contents of the information package, suitably numbered or otherwise marked so as to identify clearly all the pages, the format of that document being such as to present a record of the successive steps in the management of the EC type-approval, in particular the dates of the revisions and updating. [S](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
 
-##  [Annex II Definition of vehicle categories and vehicle types](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
+##  [Annex II to DIRECTIVE 2007/46/EC. Definition of vehicle categories and vehicle types](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
 
 ### Section B.   DEFINITION OF VEHICLE TYPE
     
@@ -99,274 +99,26 @@
 the manufacturer’s type designation, essential aspects of construction and design (chassis/floor pan (obvious and fundamental differences), power plant (internal combustion/electric/hybrid)).
   * A _Variant_ of a type means vehicles within a type which do not differ in at least the following essential respects: body style (e.g. saloon, hatchback, coupé, convertible, station-wagon, multi-purpose vehicle), power plant (
 working principle (as in item 3.2.1.1 of Annex III)), number and arrangement of cylinders, power differences of more than 30 % (the highest is more than 1,3 times the lowest), capacity differences of more than 20 % (the highest is more than 1,2 times the lowest), powered axles (number, position, interconnection), steered axles (number and position).
+  * A _Version_ of a variant means vehicles, which consist of a combination of items shown in the information package subject to the requirements in Annex VIII. Multiple entries of the following parameters may not be combined within one version: technically permissible maximum laden mass, engine capacity, maximum net power, type of gearbox and number of gears, maximum number of seating positions as defined in [Annex II C](https://github.com/VictorValverde/Personal/wiki/Definitions#section-c---definition-of-type-of-bodywork-only-for-completecompleted-vehicles).
+    
+* For the purposes of **category M2 and M3**:
+  * A _type_ shall consist of vehicles which do not differ in at least the following essential respects: the manufacturer, the manufacturer’s type designation, category, essential aspects of construction and design (
+chassis/self-supporting body, single-/double deck, rigid/articulated (obvious and fundamental differences)), number of axles, power plant (internal combustion/electric/hybrid)
+  * A _Variant_ of a type means vehicles within a type which do not differ in at least the following essential respects: class as defined in Directive 2001/85/EC of the European Parliament and of the Council of 20 November 2001 relating to special provisions for vehicles used for the carriage of passengers comprising more than eight seats in addition to the driver’s seat (1) (only for complete vehicles), extent of build (e.g. complete/incomplete), power plant (working principle (as in item 3.2.1.1 of Annex III)), number and arrangement of cylinders, power differences of more than 50 % (the highest is more than 1,5 times the lowest), capacity differences of more than 50 % (the highest is more than 1,5 times the lowest), location (front, mid, rear), technically permissible maximum laden mass differences of more than 20 % (the highest is more than 1,2 times the lowest), powered axles (number, position, interconnection), steered axles (number and position).
+  * A _Version_ of a variant means vehicles, which consist of a combination of items shown in the information package subject to the requirements in Annex VIII.
+    
+* For the purposes of **category N1, N2 and N3**:
+  * A _type_ shall consist of vehicles, which do not differ in at least the following essential respects: the manufacturer, the manufacturer’s type designation, category, essential aspects of construction and design (
+chassis/floor pan (obvious and fundamental differences), number of axles, power plant (internal combustion/electric/hybrid)).
+  * A _Variant_ of a type means vehicles within a type which do not differ in at least the following essential respects: body structural concept (e.g. platform truck/tipper/tanker/semi-trailer towing vehicle) (only for complete vehicles), extent of build (e.g. complete/incomplete), power plant (working principle (as in item 3.2.1.1 of Annex III), number and arrangement of cylinders, power differences of more than 50 % (the highest is more than 1,5 times the lowest), capacity differences of more than 50 % (the highest is more than 1,5 times the lowest), technically permissible maximum laden mass differences of more than 20 % (the highest is more than 1,2 times the lowest), 
+powered axles (number, position, interconnection), steered axles (number and position)).
   * A _Version_ of a variant means vehicles, which consist of a combination of items shown in the information package subject to the requirements in Annex VIII.
 
-Multiple entries of the following parameters may not be combined within one version: technically permissible maximum laden mass, engine capacity, maximum net power, type of gearbox and number of gears, maximum number of seating positions as defined in [Annex II C](https://github.com/VictorValverde/Personal/wiki/Definitions#section-c---definition-of-type-of-bodywork-only-for-completecompleted-vehicles).
-
-2.   For the purpose of categories M2 and M3:
-
-A ‘type’ shall consist of vehicles which do not differ in at least the following essential respects:
-
-—
-	
-
-the manufacturer,
-
-—
-	
-
-the manufacturer’s type designation,
-
-—
-	
-
-category,
-
-—
-	
-
-essential aspects of construction and design:
-
-—
-	
-
-chassis/self-supporting body, single-/double deck, rigid/articulated (obvious and fundamental differences),
-
-—
-	
-
-number of axles,
-
-—
-	
-
-power plant (internal combustion/electric/hybrid),
-
-‘Variant’ of a type means vehicles within a type which do not differ in at least the following essential respects:
-
-—
-	
-
-class as defined in Directive 2001/85/EC of the European Parliament and of the Council of 20 November 2001 relating to special provisions for vehicles used for the carriage of passengers comprising more than eight seats in addition to the driver’s seat (1) (only for complete vehicles),
-
-—
-	
-
-extent of build (e.g. complete/incomplete),
-
-—
-	
-
-power plant:
-
-—
-	
-
-working principle (as in item 3.2.1.1 of Annex III),
-
-—
-	
-
-number and arrangement of cylinders,
-
-—
-	
-
-power differences of more than 50 % (the highest is more than 1,5 times the lowest),
-
-—
-	
-
-capacity differences of more than 50 % (the highest is more than 1,5 times the lowest),
-
-—
-	
-
-location (front, mid, rear),
-
-—
-	
-
-technically permissible maximum laden mass differences of more than 20 % (the highest is more than 1,2 times the lowest),
-
-—
-	
-
-powered axles (number, position, interconnection),
-
-—
-	
-
-steered axles (number and position).
-
-‘Version’ of a variant means vehicles, which consist of a combination of items shown in the information package subject to the requirements in Annex VIII.
-
-3.   For the purpose of categories N1, N2 and N3:
-
-A ‘type’ shall consist of vehicles, which do not differ in at least the following essential respects:
-
-—
-	
-
-the manufacturer,
-
-—
-	
-
-the manufacturer’s type designation,
-
-—
-	
-
-category,
-
-—
-	
-
-essential aspects of construction and design:
-
-—
-	
-
-chassis/floor pan (obvious and fundamental differences),
-
-—
-	
-
-number of axles,
-
-—
-	
-
-power plant (internal combustion/electric/hybrid).
-
-‘Variant’ of a type means vehicles within a type which do not differ in at least the following essential respects:
-
-—
-	
-
-body structural concept (e.g. platform truck/tipper/tanker/semi-trailer towing vehicle) (only for complete vehicles),
-
-—
-	
-
-extent of build (e.g. complete/incomplete),
-
-—
-	
-
-power plant:
-
-—
-	
-
-working principle (as in item 3.2.1.1 of Annex III),
-
-—
-	
-
-number and arrangement of cylinders,
-
-—
-	
-
-power differences of more than 50 % (the highest is more than 1,5 times the lowest),
-
-—
-	
-
-capacity differences of more than 50 % (the highest is more than 1,5 times the lowest),
-
-—
-	
-
-technically permissible maximum laden mass differences of more than 20 % (the highest is more than 1,2 times the lowest),
-
-—
-	
-
-powered axles (number, position, interconnection),
-
-—
-	
-
-steered axles (number and position),
-
-‘Version’ of a variant means vehicles, which consist of a combination of items shown in the information package subject to the requirements in Annex VIII.
-
-4.   For the purpose of categories O1, O2, O3 and O4:
-
-A ‘type’ shall consist of vehicles which do not differ in at least the following essential respects:
-
-—
-	
-
-the manufacturer,
-
-—
-	
-
-the manufacturer’s type designation,
-
-—
-	
-
-category,
-
-—
-	
-
-essential aspects of construction and design:
-
-—
-	
-
-chassis/self supporting body (obvious and fundamental differences),
-
-—
-	
-
-number of axles,
-
-—
-	
-
-drawbar trailer/semi-trailer/centre axle trailer,
-
-—
-	
-
-type of braking system (e.g. unbraked/inertia/power).
-
-‘Variant’ of a type means vehicles within a type which do not differ in at least the following essential respects:
-
-—
-	
-
-extent of build (e.g. complete/incomplete),
-
-—
-	
-
-body style (e.g. caravans/platform/tanker) (only for complete/completed vehicles),
-
-—
-	
-
-technically permissible maximum laden mass differences of more than 20 % (the highest is more than 1,2 times the lowest),
-
-—
-	
-
-steered axles (number and position).
-
-‘Version’ of a variant means vehicles, which consist of a combination of items shown in the information package.
-
-5.   For all categories:
+* For **all categories**:
 
 Full identification of the vehicle just from the designations of type, variant and version must be consistent with a single accurate definition of all the technical characteristics required for the vehicle to be put into service.
 
-### Section C.   DEFINITION OF TYPE OF BODYWORK (only for complete/completed vehicles)
+### Section C. DEFINITION OF TYPE OF BODYWORK (only for complete/completed vehicles)
 
 * **Passenger cars (M1)**
   * _AA Saloon_: ISO Standard 3833-1977, term No 3.1.1.1, but including also vehicles with more than four side windows.
@@ -374,9 +126,9 @@ Full identification of the vehicle just from the designations of type, variant a
   * _AC Station wagon_: ISO Standard 3833-1977, term No 3.1.1.4 (estate car)
   * _AD Coupé_: ISO Standard 3833-1977, term No 3.1.1.5
   * _AE Convertible_: ISO Standard 3833-1977, term No 3.1.1.6
-  * _AF Multi-purpose vehicle: Motor vehicle other than those mentioned in AA to AE intended for carrying passengers and their luggage or goods, in a single compartment. However, if such a vehicle meets both of the following conditions, the vehicle is not considered to be a vehicle of category M1:
+  * _AF Multi-purpose vehicle_: Motor vehicle other than those mentioned in AA to AE intended for carrying passengers and their luggage or goods, in a single compartment. However, if such a vehicle meets both of the following conditions, the vehicle is not considered to be a vehicle of category M1:
        * the number of **seating positions, excluding the driver, is not more than six**; a ‘seating position’ shall be regarded as existing if the vehicle is provided with ‘accessible’ seat anchorages; ‘accessible’ shall mean those anchorages, which can be used. In order to prevent anchorages being ‘accessible’, the manufacturer shall physically obstruct their use, for example by welding over cover plates or by fitting similar permanent fixtures which cannot be removed by use of normally available tools; and
-       * P – (M + N × 68) > N × 68 
-        where: P = technically permissible maximum laden mass in kg;
-               M = mass in running order in kg;
-               N = number of seating positions excluding the driver.
+       * P – (M + N × 68) > N × 68 where:     
+               P = technically permissible maximum laden mass in kg;     
+               M = mass in running order in kg;   
+               N = number of seating positions excluding the driver.   
