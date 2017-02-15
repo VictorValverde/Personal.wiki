@@ -1,18 +1,18 @@
 ## DIRECTIVE 2007/46/EC OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles [Framework Directive](http://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32007L0046&from=EN). Article 3, Definitons.
 
-### Regulation
+### Regulatory definitions
 
 * **regulatory act** means a separate directive or regulation or a UNECE Regulation annexed to the Revised 1958 Agreement;
 
 * **separate directive or regulation** means a directive or regulation listed in Part I of Annex IV. This term includes also their implementing acts;
 
-### TA
+### Type-approval definitions
 
 * **type-approval** means the procedure whereby a Member State certifies that a type of vehicle, system, component or separate technical unit satisfies the relevant administrative provisions and technical requirements;
 
 * **national type-approval** means a type-approval procedure laid down by the national law of a Member State, the validity of such approval being restricted to the territory of that Member State;
 
-* **EC type-approval** means the procedure whereby a Member State certifies that a type of vehicle, system, component or separate technical unit satisfies the relevant administrative provisions and technical requirements of this Directive and of the regulatory acts listed in Annex IV or XI;
+* **EC type-approval** means the procedure whereby a Member State certifies that a type of vehicle, system, component or separate technical unit satisfies the relevant administrative provisions and technical requirements of Directive 2007/46/EC and of the regulatory acts listed in Annex IV or XI;
 
 * **individual approval** means the procedure whereby a Member State certifies that a particular vehicle, whether unique or not, satisfies the relevant administrative provisions and technical requirements;
 
@@ -24,11 +24,13 @@
 
 * **mixed type-approval** means a step-by-step type-approval procedure for which one or more system approvals are achieved during the final stage of the approval of the whole vehicle, without it being necessary to issue the EC type-approval certificates for those systems;
 
+### Vehicles & components
+
 * **motor vehicle** means any power-driven vehicle which is moved by its own means, having at least four wheels, being complete, completed or incomplete, with a maximum design speed exceeding 25 km/h;
 
 * **trailer** means any non-self-propelled vehicle on wheels which is designed and constructed to be towed by a motor vehicle;
 
-* **vehicle** means any motor vehicle or its trailer as defined in points (11) and (12);
+* **vehicle** means any motor [vehicle]() or its [trailer]();
 
 * **hybrid motor vehicle** means a vehicle with at least two different energy converters and two different energy storage systems (on-vehicle) for the purpose of vehicle propulsion;
 
