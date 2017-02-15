@@ -134,16 +134,48 @@ The types of bodywork and codifications pertinent to the vehicles of category M 
        * maximum number of seating positions as defined in [Annex II C](https://github.com/VictorValverde/Personal/wiki/Definitions#section-c---definition-of-type-of-bodywork-only-for-completecompleted-vehicles).
     
 * For the purposes of **category M2 and M3**:
-  * A _type_ shall consist of vehicles which do not differ in at least the following essential respects: the manufacturer, the manufacturer’s type designation, category, essential aspects of construction and design (
-chassis/self-supporting body, single-/double deck, rigid/articulated (obvious and fundamental differences)), number of axles, power plant (internal combustion/electric/hybrid)
-  * A _Variant_ of a type means vehicles within a type which do not differ in at least the following essential respects: class as defined in Directive 2001/85/EC of the European Parliament and of the Council of 20 November 2001 relating to special provisions for vehicles used for the carriage of passengers comprising more than eight seats in addition to the driver’s seat (1) (only for complete vehicles), extent of build (e.g. complete/incomplete), power plant (working principle (as in item 3.2.1.1 of Annex III)), number and arrangement of cylinders, power differences of more than 50 % (the highest is more than 1,5 times the lowest), capacity differences of more than 50 % (the highest is more than 1,5 times the lowest), location (front, mid, rear), technically permissible maximum laden mass differences of more than 20 % (the highest is more than 1,2 times the lowest), powered axles (number, position, interconnection), steered axles (number and position).
+  * A _type_ shall consist of vehicles which do not differ in at least the following essential respects:    
+       * the manufacturer,   
+       * the manufacturer’s type designation,   
+       * category,   
+       * essential aspects of construction and design:     
+            * chassis/self-supporting body, single-/double deck, rigid/articulated (obvious and fundamental differences)),   
+            * number of axles,    
+            * power plant (internal combustion/electric/hybrid)
+  * A _Variant_ of a type means vehicles within a type which do not differ in at least the following essential respects:    
+        * class as [defined](http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32001L0085&from=EN) in Directive 2001/85/EC of the European Parliament and of the Council of 20 November 2001 relating to special provisions for vehicles used for the carriage of passengers comprising more than eight seats in addition to the driver’s seat (only for complete vehicles),   
+        * extent of build (e.g. complete/incomplete),    
+        * power plant:   
+             * working principle (as in item 3.2.1.1 of Annex III: positive ignition/compression ignition, four stroke/two stroke,     
+             * number and arrangement of cylinders,   
+             * power differences of more than 50 % (the highest is more than 1,5 times the lowest),   
+             * capacity differences of more than 50 % (the highest is more than 1,5 times the lowest),    
+             * location (front, mid, rear),   
+         * technically permissible maximum laden mass differences of more than 20 % (the highest is more than 1,2 times the lowest),   
+         * powered axles (number, position, interconnection),    
+         * steered axles (number and position).       
   * A _Version_ of a variant means vehicles, which consist of a combination of items shown in the information package subject to the requirements in Annex VIII.
     
 * For the purposes of **category N1, N2 and N3**:
-  * A _type_ shall consist of vehicles, which do not differ in at least the following essential respects: the manufacturer, the manufacturer’s type designation, category, essential aspects of construction and design (
-chassis/floor pan (obvious and fundamental differences), number of axles, power plant (internal combustion/electric/hybrid)).
-  * A _Variant_ of a type means vehicles within a type which do not differ in at least the following essential respects: body structural concept (e.g. platform truck/tipper/tanker/semi-trailer towing vehicle) (only for complete vehicles), extent of build (e.g. complete/incomplete), power plant (working principle (as in item 3.2.1.1 of Annex III), number and arrangement of cylinders, power differences of more than 50 % (the highest is more than 1,5 times the lowest), capacity differences of more than 50 % (the highest is more than 1,5 times the lowest), technically permissible maximum laden mass differences of more than 20 % (the highest is more than 1,2 times the lowest), 
-powered axles (number, position, interconnection), steered axles (number and position)).
+  * A _type_ shall consist of vehicles, which do not differ in at least the following essential respects:    
+         * the manufacturer,     
+         * the manufacturer’s type designation,   
+         * category,   
+         * essential aspects of construction and design:   
+              * chassis/floor pan (obvious and fundamental differences),    
+              * number of axles,      
+              * power plant (internal combustion/electric/hybrid).   
+  * A _Variant_ of a type means vehicles within a type which do not differ in at least the following essential respects:    
+        * body structural concept (e.g. platform truck/tipper/tanker/semi-trailer towing vehicle) (only for complete vehicles),    
+        * extent of build (e.g. complete/incomplete),   
+        * power plant:
+              * working principle (as in item 3.2.1.1 of Annex III: positive ignition/compression ignition, four stroke/two stroke),    
+              * number and arrangement of cylinders,   
+              * power differences of more than 50 % (the highest is more than 1,5 times the lowest),   
+              * capacity differences of more than 50 % (the highest is more than 1,5 times the lowest),    
+        * technically permissible maximum laden mass differences of more than 20 % (the highest is more than 1,2 times the lowest),   
+        * powered axles (number, position, interconnection),   
+        * steered axles (number and position).
   * A _Version_ of a variant means vehicles, which consist of a combination of items shown in the information package subject to the requirements in Annex VIII.
 
 * For **all categories**:
