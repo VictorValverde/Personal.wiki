@@ -2,7 +2,7 @@
 
 ### Regulatory definitions
 
-* **regulatory act** means a separate directive or regulation or a UNECE Regulation annexed to the Revised 1958 Agreement;
+* **regulatory act** means a separate directive or regulation or a UNECE Regulation annexed to the Revised 1958 Agreement; [S]()
 
 * **separate directive or regulation** means a directive or regulation listed in Part I of Annex IV. This term includes also their implementing acts;
 
@@ -30,11 +30,11 @@
 
 * **trailer** means any non-self-propelled vehicle on wheels which is designed and constructed to be towed by a motor vehicle;
 
-* **vehicle** means any motor [vehicle]() or its [trailer]();
+* **vehicle** means any motor vehicle or its trailer;
 
 * **hybrid motor vehicle** means a vehicle with at least two different energy converters and two different energy storage systems (on-vehicle) for the purpose of vehicle propulsion;
 
-* **hybrid electric vehicle** means a hybrid vehicle that, for the purpose of mechanical propulsion, draws energy from both of the following on-vehicle sources of stored energy/power: a consumable fuel and an electrical energy/power storage device (e.g. battery, capacitor, flywheel/generator, etc.);
+* **hybrid electric vehicle** means a hybrid vehicle that, for the purpose of mechanical propulsion, draws energy from both of the following on-vehicle sources of stored energy/power: i) a consumable fuel, and ii) an electrical energy/power storage device (e.g. battery, capacitor, flywheel/generator, etc.);
 
 * **mobile machinery** means any self-propelled vehicle which is designed and constructed specifically to perform work which, because of its construction characteristics, is not suitable for carrying passengers or for transporting goods. Machinery mounted on a motor vehicle chassis shall not be considered as mobile machinery;
 
