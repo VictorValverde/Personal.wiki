@@ -97,7 +97,7 @@ the manufacturer’s type designation, essential aspects of construction and des
 working principle (as in item 3.2.1.1 of Annex III)), number and arrangement of cylinders, power differences of more than 30 % (the highest is more than 1,3 times the lowest), capacity differences of more than 20 % (the highest is more than 1,2 times the lowest), powered axles (number, position, interconnection), steered axles (number and position).
   * A _Version_ of a variant means vehicles, which consist of a combination of items shown in the information package subject to the requirements in Annex VIII.
 
-Multiple entries of the following parameters may not be combined within one version: technically permissible maximum laden mass, engine capacity, maximum net power, type of gearbox and number of gears, maximum number of seating positions as defined in Annex II C.
+Multiple entries of the following parameters may not be combined within one version: technically permissible maximum laden mass, engine capacity, maximum net power, type of gearbox and number of gears, maximum number of seating positions as defined in [Annex II C](https://github.com/VictorValverde/Personal/wiki/Definitions#section-c---definition-of-type-of-bodywork-only-for-completecompleted-vehicles).
 
 2.   For the purpose of categories M2 and M3:
 
