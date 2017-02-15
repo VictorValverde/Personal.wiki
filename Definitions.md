@@ -92,7 +92,23 @@
 
 ##  [Annex II to DIRECTIVE 2007/46/EC. Definition of vehicle categories and vehicle types](https://github.com/VictorValverde/Personal/wiki/Definitions#directive-200746ec-of-the-european-parliament-and-of-the-council-of-5-september-2007-establishing-a-framework-for-the-approval-of-motor-vehicles-and-their-trailers-and-of-systems-components-and-separate-technical-units-intended-for-such-vehicles-framework-directive-article-3-definitons)
 
-### Section B.   DEFINITION OF VEHICLE TYPE
+### Section A. DEFINITION OF VEHICLE CATEGORY
+
+Vehicle categories are defined according to the following classification: (Where reference is made to ‘maximum mass’ in the following definitions, this means ‘technically permissible maximum laden mass’ as specified in item 2.8 of Annex I.)
+
+* **Category M**: Motor vehicles with at least four wheels designed and constructed for the carriage of passengers.
+    * _Category M1_: Vehicles designed and constructed for the carriage of passengers and comprising no more than eight seats in addition to the driver’s seat.
+    * _Category M2_: Vehicles designed and constructed for the carriage of passengers, comprising more than eight seats in addition to the driver’s seat, and having a maximum mass not exceeding 5 tonnes.
+    * _Category M3_: Vehicles designed and constructed for the carriage of passengers, comprising more than eight seats in addition to the driver’s seat, and having a maximum mass exceeding 5 tonnes.
+
+The types of bodywork and codifications pertinent to the vehicles of category M are defined in [Part C of this Annex]() paragraph 1 (vehicles of category M1) and paragraph 2 (vehicles of categories M2 and M3) to be used for the purpose specified in that Part.
+
+* **Category N**: Motor vehicles with at least four wheels designed and constructed for the carriage of goods.
+    * _Category N1_: Vehicles designed and constructed for the carriage of goods and having a maximum mass not exceeding 3,5 tonnes.
+    * _Category N2_: Vehicles designed and constructed for the carriage of goods and having a maximum mass exceeding 3,5 tonnes but not exceeding 12 tonnes.
+    * _Category N3_: Vehicles designed and constructed for the carriage of goods and having a maximum mass exceeding 12 tonnes.
+
+### Section B. DEFINITION OF VEHICLE TYPE
     
 * For the purposes of **category M1**:
   * A _type_ shall consist of vehicles which do not differ in at least the following essential respects: the manufacturer,
