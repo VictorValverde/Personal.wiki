@@ -101,7 +101,7 @@ Vehicle categories are defined according to the following classification: (Where
     * _Category M2_: Vehicles designed and constructed for the carriage of passengers, comprising more than eight seats in addition to the driver’s seat, and having a maximum mass not exceeding 5 tonnes.
     * _Category M3_: Vehicles designed and constructed for the carriage of passengers, comprising more than eight seats in addition to the driver’s seat, and having a maximum mass exceeding 5 tonnes.
 
-The types of bodywork and codifications pertinent to the vehicles of category M are defined in [Part C of this Annex]() paragraph 1 (vehicles of category M1) and paragraph 2 (vehicles of categories M2 and M3) to be used for the purpose specified in that Part.
+The types of bodywork and codifications pertinent to the vehicles of category M are defined in [Part C of this Annex](https://github.com/VictorValverde/Personal/wiki/Definitions#section-c-definition-of-type-of-bodywork-only-for-completecompleted-vehicles) paragraph 1 (vehicles of category M1) and paragraph 2 (vehicles of categories M2 and M3) to be used for the purpose specified in that Part.
 
 * **Category N**: Motor vehicles with at least four wheels designed and constructed for the carriage of goods.
     * _Category N1_: Vehicles designed and constructed for the carriage of goods and having a maximum mass not exceeding 3,5 tonnes.
@@ -111,11 +111,27 @@ The types of bodywork and codifications pertinent to the vehicles of category M 
 ### Section B. DEFINITION OF VEHICLE TYPE
     
 * For the purposes of **category M1**:
-  * A _type_ shall consist of vehicles which do not differ in at least the following essential respects: the manufacturer,
-the manufacturer’s type designation, essential aspects of construction and design (chassis/floor pan (obvious and fundamental differences), power plant (internal combustion/electric/hybrid)).
-  * A _Variant_ of a type means vehicles within a type which do not differ in at least the following essential respects: body style (e.g. saloon, hatchback, coupé, convertible, station-wagon, multi-purpose vehicle), power plant (
-working principle (as in item 3.2.1.1 of Annex III)), number and arrangement of cylinders, power differences of more than 30 % (the highest is more than 1,3 times the lowest), capacity differences of more than 20 % (the highest is more than 1,2 times the lowest), powered axles (number, position, interconnection), steered axles (number and position).
-  * A _Version_ of a variant means vehicles, which consist of a combination of items shown in the information package subject to the requirements in Annex VIII. Multiple entries of the following parameters may not be combined within one version: technically permissible maximum laden mass, engine capacity, maximum net power, type of gearbox and number of gears, maximum number of seating positions as defined in [Annex II C](https://github.com/VictorValverde/Personal/wiki/Definitions#section-c---definition-of-type-of-bodywork-only-for-completecompleted-vehicles).
+  * A _type_ shall consist of vehicles which do not differ in at least the following essential respects:   
+       * the manufacturer,   
+       * the manufacturer’s type designation,   
+       * essential aspects of construction and design:   
+            * chassis/floor pan (obvious and fundamental differences),   
+            * power plant (internal combustion/electric/hybrid).
+  * A _Variant_ of a type means vehicles within a type which do not differ in at least the following essential respects:    
+       * body style (e.g. saloon, hatchback, coupé, convertible, station-wagon, multi-purpose vehicle),  
+       * power plant:   
+            * working principle (as in item 3.2.1.1 of Annex III),   
+            * number and arrangement of cylinders,   
+            * power differences of more than 30 % (the highest is more than 1,3 times the lowest),    
+            * capacity differences of more than 20 % (the highest is more than 1,2 times the lowest),  
+       * powered axles (number, position, interconnection),   
+       * steered axles (number and position).
+  * A _Version_ of a variant means vehicles, which consist of a combination of items shown in the information package subject to the requirements in Annex VIII. Multiple entries of the following parameters may not be combined within one version:    
+       * technically permissible maximum laden mass,   
+       * engine capacity,   
+       * maximum net power,  
+       * type of gearbox and number of gears,   
+       * maximum number of seating positions as defined in [Annex II C](https://github.com/VictorValverde/Personal/wiki/Definitions#section-c---definition-of-type-of-bodywork-only-for-completecompleted-vehicles).
     
 * For the purposes of **category M2 and M3**:
   * A _type_ shall consist of vehicles which do not differ in at least the following essential respects: the manufacturer, the manufacturer’s type designation, category, essential aspects of construction and design (
