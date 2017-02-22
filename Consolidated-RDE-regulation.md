@@ -2,8 +2,14 @@ I am creating this wiki with the aim to contain a consolidated version of the RD
 The idea is to keep the version of every regulation with a color code so that nothing is lost.   
 
 **Mother regulation**:
+REGULATION (EC) No 715/2007 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 20 June 2007 on type approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information (Text with EEA relevance) OJ L171, 29.6.2007, p. 1–16. [Plain text link](http://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0692&from=en)   
+    
+** Implementing regulation**
 Commission Regulation (EC) No 692/2008 of 18 July 2008 implementing and amending Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information (Text with EEA relevance) OJ L 199, 28.7.2008, p. 1–136. [Plain text link](http://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0692&from=en)
 
+** Ammending regulation RDE3**
+COMMISSION REGULATION (EU) …/… of XXX amending Commission Regulation (EU) 2017/xxx and Directive 2007/46/EC of the European Parliament and of the Council as regards real-driving emissions from light passenger and commercial vehicles (Euro 6) [.docx version](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=Search.getPDF&ds_id=48924&version=4&AttLang=en&db_number=1&docType=DRAFT_MEASURE)
+Annexes to RDE3 [.docx version](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=Search.getPDF&ds_id=48924&version=4&AttLang=en&db_number=2&docType=DRAFT_MEASURE)
 ```
   1st package
 ```   
