@@ -67,8 +67,10 @@ For the purposes of this Regulation, the following definitions shall apply:
 - 42. portable emissions measurement system (PEMS) means a portable emissions measurement system meeting the requirements specified in Appendix 1 to Annex IIIA;     
 ```
 ```diff
-+ 43. base emission strategy (BES) means an emission strategy that is active throughout the speed and load operating range of the vehicle unless an auxiliary emission strategy is activated;    
-+ 44. auxiliary emission strategy (AES) means an emission strategy that becomes active and replaces or modifies a BES for a specific purpose and in response to a specific set of ambient or operating conditions and only remains operational as long as those conditions exist.   
++ 43. base emission strategy (BES) means an emission strategy that is active throughout the speed and load operating    
++ range of the vehicle unless an auxiliary emission strategy is activated;      
++ 44. auxiliary emission strategy (AES) means an emission strategy that becomes active and replaces or modifies a BES   
++ for a specific purpose and in response to a specific set of ambient or operating conditions and only remains operational as long as those conditions exist.   
 ```
 ```diff
 - 32. small volume manufacturer means a manufacturer whose worldwide annual production is less than 10 000 units for the year prior to the one for which the type approval is granted and:  
@@ -100,3 +102,47 @@ Type-approval in accordance with Regulation (EC) No 715/2007 may only be issued 
 ```diff
 - 11. The requirements of Annex IIIA shall not apply to emission type-approvals according to Regulation (EC) 715/2007 granted to ultra-small-volume manufacturers.
 ```
+### Article 4. Requirements for type-approval regarding the OBD system
+
+### Article 5. Application for EC type-approval of a vehicle with regard to emissions and access to vehicle repair and maintenance information
+```diff
+- 11. In order for the approval authorities to be able to assess the proper use of AES, taking into account the   
+- prohibition of defeat devices contained in Article 5(2) of Regulation (EC) No 715/2007, the manufacturer shall also  
+- provide an extended documentation package, as described in Appendix 3a of Annex I to this Regulation.    
+- The extended documentation package referred to in paragraph 11 shall remain strictly confidential. The package   
+- shall be identified and dated by the approval authority and kept by that authority for at least ten years after  
+- the approval is granted. The extended documentation package shall be transmitted to the Commission upon request.
+```
+
+### Article 6. Administrative provisions for EC type-approval of a vehicle with regard to emissions and access to vehicle repair and maintenance information
+```
+The requirements of Regulation (EC) No 715/2007 shall be deemed to be met if all the following conditions are fulfilled:    
+(a) the requirements of [Article 3(10)](#article-3-requirements-for-type-approval) are met;    
+(b) the requirements of [Article 13](#article-13-access-to-vehicle-OBD-and-vehicle-repair-and-maintenance-information) of this Regulation are met;    
+(c) for vehicles type-approved to the requirements of the Euro 5 emission limits given in Table 1 of Annex I of  
+Regulation (EC) No 715/2007, the vehicle has been approved according to [UN/ECE Regulations No 83](https://publications.europa.eu/en/publication-detail/-/publication/2f8f0ce5-66fb-4a38-ae68-558ae1b04a5f/language-en),  
+series of amendments 06, No 85, No 101, series of amendments 01 and in the case of compression ignition vehicles No 24 Part III, series of amendments 03;   
+(d) for vehicles type-approved to the requirements of the Euro 6 emission limits given in Table 2 of Annex I of   
+Regulation (EC) No 715/2007, the vehicle has been approved according to UN/ECE Regulations No 83, series of   
+amendments 07, No 85 and its supplements, No 101, Revision 3 (comprising series of amendments 01 and their   
+supplements) and in the case of compression ignition vehicles No 24 Part III, series of amendments 03.
+```
+
+### Article 7. Amendments to type-approvals
+
+### Article 8. Conformity of production
+
+### Article 9. In service conformity
+The in-service conformity measures shall be checked for a period of up to 5 years of age or 100 000 km, whichever is the sooner.
+
+### Article 10. Pollution control devices
+
+### Article 11. Application for EC type-approval of a type of replacement pollution control device as a separate technical unit
+
+### Article 12. Administrative provisions for EC type-approval of replacement pollution control device as separate technical unit
+
+### Article 13. Access to vehicle OBD and vehicle repair and maintenance information
+
+### Article 14. Compliance with the obligations regarding access to vehicle OBD and vehicle repair and maintenance information
+
+### Article 15. Special requirements regarding type approval information
