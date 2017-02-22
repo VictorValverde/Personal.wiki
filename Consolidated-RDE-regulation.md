@@ -1,6 +1,6 @@
 I am creating this wiki with the aim to contain a consolidated version of the RDE regulation considering all the individual packages that have been published so far.   
 The idea is to keep the version of every regulation with a color code so that nothing is lost.   
-
+    
 **Framework Directive**  
 Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles [Link to original text](http://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32007L0046). [Link to consolidated version of 01/07/2016](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02007L0046-20160701)   
    
