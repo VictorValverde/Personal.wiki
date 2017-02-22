@@ -1,7 +1,22 @@
-I am creating this wiki with the aim to contain a consolidated version of the RDE regulation considering all the individual packages that have been published so far.   
+This wiki contains a consolidated version of the RDE regulation based on the 3 individual packages that have been published so far.   
 The idea is to keep the version of every regulation with a color code so that nothing is lost.   
     
-## Type approval Framework Directive  
+Proposed color code    
+```
+  RDE1
+```   
+```diff
++ RDE2
+```
+```diff
+- RDE3
+```
+    
+The first part of the wiki contains links to Type-approval relevant EC regulations, whereas the second part is a personal consolidated version of the Implementing TA regulation (692/2008) that highlights the RDE relevant parts only. 
+    
+# Type-approval EC Regulations
+
+## Type-approval Framework Directive  
 _Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles._   
 [Link to original text](http://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32007L0046).   
 [Link to consolidated version of 01/07/2016](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02007L0046-20160701)    
@@ -34,20 +49,8 @@ _Commission Regulation (EC) No 692/2008 of 18 July 2008 implementing and amendin
 _Commission Regulation (EU) …/… of XXX amending Commission Regulation (EU) 2017/xxx and Directive 2007/46/EC of the European Parliament and of the Council as regards real-driving emissions from light passenger and commercial vehicles (Euro 6)_    
 [Regulation .docx version](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=Search.getPDF&ds_id=48924&version=4&AttLang=en&db_number=1&docType=DRAFT_MEASURE)    
 [Annexes to RDE3 .docx version](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=Search.getPDF&ds_id=48924&version=4&AttLang=en&db_number=2&docType=DRAFT_MEASURE)   
-
     
-Proposed color code    
-```
-  1st package
-```   
-```diff
-+ RDE2
-```
-```diff
-- RDE3
-```
-
-***
+# Consolidated RDE regulation
  
 **Article 1. Subject matter**     
 This Regulation lays down measures for the implementation of Articles 4, 5 and 8 of [Regulation (EC) No 715/2007](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2007:171:0001:0016:EN:PDF).   
