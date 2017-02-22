@@ -1,7 +1,7 @@
 This wiki contains a consolidated version of the RDE regulation based on the 3 individual packages that have been published so far.   
 The idea is to keep the version of every regulation with a color code so that nothing is lost.   
     
-Proposed color code    
+**Used color code**    
 ```
   RDE1
 ```   
@@ -52,16 +52,15 @@ _Commission Regulation (EU) …/… of XXX amending Commission Regulation (EU) 2
     
 # Consolidated RDE regulation
    
-**Commission Regulation (EC) No 692/2008 of 18 July 2008 implementing and amending Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information**
+The following corresponds to the consolidated 16/05/2016 version of the **Commission Regulation (EC) No 692/2008 of 18 July 2008 implementing and amending Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information** & text from the **RDE3**, highlighting only what is relative to RDE.
  
-**Article 1. Subject matter**     
+### Article 1. Subject matter     
 This Regulation lays down measures for the implementation of Articles 4, 5 and 8 of Regulation (EC) No 715/2007 that state:      
 - Article 4. Member States shall approve only vehicles that satisfy the requirements of this Directive.   
 - Article 5. The manufacturer is responsible to the approval authority for all aspects of the approval process and for ensuring conformity of production (CoP, that aims to ensure that each produced vehicle is in conformity with the approved type).   
 - Article 8. Member States may not grant any EC type-approval without first ensuring that the CoP have been duly and satisfactorily implemented. Member States shall grant an EC approval in respect of a type of vehicle which conforms to the particulars in the information folder and which meets the technical requirements specified by the relevant regulatory acts listed in Annex IV.
 
-**Article 2. Definitions**   
-    
+### Article 2. Definitions   
 For the purposes of this Regulation, the following definitions shall apply:   
 ```   
 - 41. real driving emissions (RDE) means the emissions of a vehicle under its normal conditions of use   
@@ -79,4 +78,22 @@ For the purposes of this Regulation, the following definitions shall apply:
 - 32a. own production facility means a manufacturing or assembly plant used by the manufacturer for the purpose of manufacturing or assembling new vehicles for that manufacturer, including, where relevant, vehicles which are intended for export   
 - 32b. own design centre means a facility in which the whole vehicle is designed and developed, and which is under the control and use of the manufacturer    
 - 32c. ultra-small-volume manufacturers means a small volume manufacturer which has registrations of less than 1 000 in the Community for the year prior to the one the type approval is granted
+```
+
+### Article 3. Requirements for type-approval
+```
+10.  The manufacturer shall ensure that, throughout the normal life of a vehicle which is type-approved in accordance with Regulation (EC) No 715/2007, its emissions as determined in accordance with the requirements set out in Annex IIIA to this Regulation and emitted at an RDE test performed in accordance with that Annex, shall not exceed the values set out therein.
+
+Type-approval in accordance with Regulation (EC) No 715/2007 may only be issued if the vehicle is part of a validated PEMS test family according to Appendix 7 of Annex IIIA.
+```
+```diff
++ Until 01/09/2017 and 01/09/2019 (for vehicles M1, M2, +1 year for vehicles of category N1 class II and III and category N2) the following provisions shall apply:     
++ a) The requirements of point 2.1 of Annex IIIA [Verifying real driving emissions / Not-to-exceed emission limits] shall not apply    
++ b) The other requirements of Annex IIIA, in particular with regard to RDE tests to be performed and data to be recorded and made available, shall apply only to new type-approvals according to Regulation (EC) No 715/2007 issued after the twentieth day following that of the publication of Annex IIIA in the Official Journal of the European Union.
++ c) The requirements of Annex IIIA shall not apply to type-approvals granted to small-volume manufacturers as defined in Article 2(32) of this Regulation.    
++ d) Where the requirements set out in Appendices 5 and 6 of Annex IIIA are satisfied for only one of the two data evaluation methods described in those Appendices, the following procedures shall be followed:    
++ (i) one additional RDE test shall be performed;   
++ (ii) where those requirements are again satisfied for only one method the analysis of the completeness and normality shall be recorded for both methods and the calculation required by point 9.3 of Annex IIIA may be limited to the method for which the completeness and normality requirements are satisfied.   
+The data of both RDE tests and of the analysis of the completeness and normality shall be recorded and made available for examining the difference in the results of the two data evaluation methods.   
++ e) The power at the wheels of the test vehicle shall be determined either by wheel hub torque measurement or from the CO2 mass flow using ‘Velines’ according to point 4 of Appendix 6 of Annex IIIA.   
 ```
