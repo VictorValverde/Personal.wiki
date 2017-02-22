@@ -94,6 +94,9 @@ Type-approval in accordance with Regulation (EC) No 715/2007 may only be issued 
 + d) Where the requirements set out in Appendices 5 and 6 of Annex IIIA are satisfied for only one of the two data evaluation methods described in those Appendices, the following procedures shall be followed:    
 + (i) one additional RDE test shall be performed;   
 + (ii) where those requirements are again satisfied for only one method the analysis of the completeness and normality shall be recorded for both methods and the calculation required by point 9.3 of Annex IIIA may be limited to the method for which the completeness and normality requirements are satisfied.   
-The data of both RDE tests and of the analysis of the completeness and normality shall be recorded and made available for examining the difference in the results of the two data evaluation methods.   
++ The data of both RDE tests and of the analysis of the completeness and normality shall be recorded and made available for examining the difference in the results of the two data evaluation methods.   
 + e) The power at the wheels of the test vehicle shall be determined either by wheel hub torque measurement or from the CO2 mass flow using ‘Velines’ according to point 4 of Appendix 6 of Annex IIIA.   
+```
+```diff
+- 11. The requirements of Annex IIIA shall not apply to emission type-approvals according to Regulation (EC) 715/2007 granted to ultra-small-volume manufacturers.
 ```
