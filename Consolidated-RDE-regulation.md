@@ -30,18 +30,21 @@ _Commission Regulation (EC) No 692/2008 of 18 July 2008 implementing and amendin
 - **RDE1** _Commission Regulation (EU) 2016/427 of 10 March 2016 amending Regulation (EC) No 692/2008 as regards emissions from light passenger and commercial vehicles (Euro 6)_ [Link to regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0427)         
 - **RDE2** _Commission Regulation (EU) 2016/646 of 20 April 2016 amending Regulation (EC) No 692/2008 as regards emissions from light passenger and commercial vehicles (Euro 6)_ [Link to regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1487755932084&uri=CELEX:32016R0646)   
     
-**RDE3: regulation ammending the mother regulation 20**   
-COMMISSION REGULATION (EU) …/… of XXX amending Commission Regulation (EU) 2017/xxx and Directive 2007/46/EC of the European Parliament and of the Council as regards real-driving emissions from light passenger and commercial vehicles (Euro 6) [.docx version](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=Search.getPDF&ds_id=48924&version=4&AttLang=en&db_number=1&docType=DRAFT_MEASURE)    
-Annexes to RDE3 [.docx version](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=Search.getPDF&ds_id=48924&version=4&AttLang=en&db_number=2&docType=DRAFT_MEASURE)   
+**RDE3**   
+_Commission Regulation (EU) …/… of XXX amending Commission Regulation (EU) 2017/xxx and Directive 2007/46/EC of the European Parliament and of the Council as regards real-driving emissions from light passenger and commercial vehicles (Euro 6)_    
+[Regulation .docx version](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=Search.getPDF&ds_id=48924&version=4&AttLang=en&db_number=1&docType=DRAFT_MEASURE)    
+[Annexes to RDE3 .docx version](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=Search.getPDF&ds_id=48924&version=4&AttLang=en&db_number=2&docType=DRAFT_MEASURE)   
+
     
+Proposed color code    
 ```
   1st package
 ```   
 ```diff
-+ 2nd package
++ RDE2
 ```
 ```diff
-- 3rd package
+- RDE3
 ```
 
 ***
