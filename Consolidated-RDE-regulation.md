@@ -1,19 +1,22 @@
 I am creating this wiki with the aim to contain a consolidated version of the RDE regulation considering all the individual packages that have been published so far.   
 The idea is to keep the version of every regulation with a color code so that nothing is lost.   
     
-**Framework Directive**  
-_Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles_ [Link to original text](http://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32007L0046). [Link to consolidated version of 01/07/2016](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02007L0046-20160701)   
+## Type approval Framework Directive  
+_Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles._   
+[Link to original text](http://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32007L0046).   
+[Link to consolidated version of 01/07/2016](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02007L0046-20160701)    
    
-**"_Mother_" regulation**   
-REGULATION (EC) No 715/2007 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 20 June 2007 on type approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information (Text with EEA relevance) OJ L171, 29.6.2007, p. 1–16. [Plain text link](http://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0692&from=en)   
-      
-**Consolidated Regulation 715/2007**   
-[This consolidated](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02007R0715-20121231) version of the regulation includes the amendments, abolitions, replacements, and additions forseen in the following regulations, not directly related to RDE:   
-- Commission Regulation (EC) No 692/2008 of 18 July 2008 implementing and amending Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information (Text with EEA relevance) OJ L 199, 28.7.2008, p. 1–136. [Link to regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R0692)
+## TA mother regulation   
+_Regulation (EC) No 715/2007 of the European Parliament and of the Council of 20 June 2007 on type approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information._   
+[Link to original text](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R0692)   
+[Link to consolidated version of 31/12/2012](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02007R0715-20121231). This version of the regulation includes the amendments, abolitions, replacements, and additions forseen in the following regulations:   
+- Implementing regulation
 - Regulation (EC) No 595/2009 of the European Parliament and of the Council of 18 June 2009 on type-approval of motor vehicles and engines with respect to emissions from **heavy duty vehicles** (Euro VI) and on access to vehicle repair and maintenance information and amending Regulation (EC) No 715/2007 and Directive 2007/46/EC and repealing Directives 80/1269/EEC, 2005/55/EC and 2005/78/EC [Link to regulation](eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:32009R0595)   
 - Commission Regulation (EU) No 566/2011 of 8 June 2011 amending Regulation (EC) No 715/2007 of the European Parliament and of the Council and Commission Regulation (EC) No 692/2008 as regards access to vehicle repair and maintenance information [Link to regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R0566)     
 - Commission Regulation (EU) No 459/2012 of 29 May 2012 amending Regulation (EC) No 715/2007 of the European Parliament and of the Council and Commission Regulation (EC) No 692/2008 as regards emissions from light passenger and commercial vehicles (Euro 6) [Link to regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012R0459)
 
+## Implementing TA regualtion
+_Commission Regulation (EC) No 692/2008 of 18 July 2008 implementing and amending Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information_    [Link to regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R0692)
 **RDE1: regulation ammending the implementing regulation 692/2008**   
 Commission Regulation (EU) 2016/427 of 10 March 2016 amending Regulation (EC) No 692/2008 as regards emissions from light passenger and commercial vehicles (Euro 6) [Link to regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0427)         
    
