@@ -1,7 +1,7 @@
 I am creating this wiki with the aim to contain a consolidated version of the RDE regulation considering all the individual packages that have been published so far.   
 The idea is to keep the version of every regulation with a color code so that nothing is lost.   
 
-**Mother regulation**   
+**"_Mother_" regulation**   
 REGULATION (EC) No 715/2007 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 20 June 2007 on type approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information (Text with EEA relevance) OJ L171, 29.6.2007, p. 1–16. [Plain text link](http://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32008R0692&from=en)   
       
 **Consolidated Regulation 715/2007**   
