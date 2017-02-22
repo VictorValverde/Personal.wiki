@@ -12,7 +12,7 @@ Proposed color code
 - RDE3
 ```
     
-The [first part of the wiki](#type-approval-ec-regulations) contains links to Type-approval relevant EC regulations, whereas the [second part](#consolidated-RDE-regulation) is a personal consolidated version of the Implementing TA regulation (692/2008) that highlights the RDE relevant parts only. 
+The [first part of the wiki](#type-approval-ec-regulations) contains links to Type-approval relevant EC regulations, whereas the [second part](#consolidated-rde-regulation) is a personal consolidated version of the Implementing TA regulation (692/2008) that highlights the RDE relevant parts only. 
     
 # Type-approval EC Regulations
 
