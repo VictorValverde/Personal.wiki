@@ -44,7 +44,9 @@ _Commission Regulation (EC) No 692/2008 of 18 July 2008 implementing and amendin
 - _Commission Regulation (EU) 2015/45 of 14 January 2015 amending Directive 2007/46/EC of the European Parliament and of the Council and Commission Regulation (EC) No 692/2008 as regards **innovative technologies for reducing CO2 emissions** from light commercial vehicles_ [Link to regulation](eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:32015R0045)    
 - **RDE1** _Commission Regulation (EU) 2016/427 of 10 March 2016 amending Regulation (EC) No 692/2008 as regards emissions from light passenger and commercial vehicles (Euro 6)_ [Link to regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0427)         
 - **RDE2** _Commission Regulation (EU) 2016/646 of 20 April 2016 amending Regulation (EC) No 692/2008 as regards emissions from light passenger and commercial vehicles (Euro 6)_ [Link to regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1487755932084&uri=CELEX:32016R0646)   
-    
+
+**YET TO BE PUBLISHED - [Citing Link](http://europeanmemoranda.cabinetoffice.gov.uk/files/2017/01/170118_-_Real_Driving_Emissions_%281%29.pdf)** Commission Regulation (EU) 2017/xxx of xxx supplementing Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information, amending Directive 2007/46/EC of the European Parliament and of the Council, Commission Regulation (EC) No 692/2008 and Commission Regulation (EU) No 1230/2012 and repealing Regulation (EC) No 692/2008 
+       
 **RDE3**   
 _Commission Regulation (EU) …/… of XXX amending Commission Regulation (EU) 2017/xxx and Directive 2007/46/EC of the European Parliament and of the Council as regards real-driving emissions from light passenger and commercial vehicles (Euro 6)_    
 [Regulation .docx version](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=Search.getPDF&ds_id=48924&version=4&AttLang=en&db_number=1&docType=DRAFT_MEASURE)    
