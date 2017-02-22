@@ -164,3 +164,103 @@ supplements) and in the case of compression ignition vehicles No 24 Part III, se
 - 4 months following the dates specified in Article 10(5) of Regulation (EC) 715/2007, small volume manufacturers  
 - shall monitor and report the RDE values of their vehicles.  
 ```
+
+### Article 16. Amendments to Council Directive 2007/46/EC
+
+### Article 17. Amendments to Regulation (EC) No 715/2007
+
+### Article 18. Entry into force
+
+### Article 18bis. Hybrid and plug-in hybrid vehicles
+```diff
+- The Commission shall work to prepare a revised methodology to include a robust and complete evaluation method  
+- for hybrid and plug-in hybrid vehicles with an aim to ensure that their RDE values are directly comparable to  
+- those of conventional vehicles with the objective of presenting it in the next amendment of the Regulation.
+```
+
+***
+
+## LIST OF ANNEXES
+
+### ANNEX I Administrative provisions for EC type-approval
+ - Appendix 1 Verification of conformity of production for Type 1-test statistical method
+ - Appendix 2 Calculations for conformity of production for EVs
+ - Appendix 3 Model information document
+ - Appendix 3a Extended Documentation Package
+ - Appendix 4 Model EC type-approval certificate
+ - Appendix 5 OBD related information
+ - Appendix 6 EC type-approval certificate numbering system
+ - Appendix 7 Manufacturer's certificate of compliance with OBD in-use performance requirements
+ - Appendix 8a Type 1 test Test Report template (including ATCT) with minimum reporting requirements
+ - Appendix 8b Road Load Test Report template with minimum reporting requirements 
+ - Appendix 8c Test Sheet template
+
+### ANNEX II In-service conformity
+ - Appendix 1 In-service conformity check
+ - Appendix 2 Statistical procedure for tailpipe emissions in-service conformity testing
+ - Appendix 3 Responsibilities for in-service conformity
+
+### ANNEX III Real Driving emissions
+ - Appendix 1 Test procedure for vehicle emissions testing with a Portable Emissions Measurement System (PEMS)
+ - Appendix 2 Specifications and calibration of PEMS components and signals
+ - Appendix 3 Validation of PEMS and non-traceable exhaust mass flow rate
+ - Appendix 4 Determination of emissions
+ - Appendix 5 Verification of trip dynamic conditions with method 1 (Moving Averaging Window)
+ - Appendix 6 Verification of trip dynamic conditions with method 2 (Power Binning)
+ - Appendix 7 Selection of vehicles for PEMS testing at initial type approval
+    - Appendix 7a Verification of overall trip dynamics
+    - Appendix 7b Procedure to determine the cumulative positive elevation gain of a trip
+- Appendix 8 Data exchange and reporting requirements
+- Appendix 9 Manufacturer's certificate of compliance
+
+### ANNEX IV Emissions data required at type-approval for roadworthiness purposes
+ - Appendix 1 Measuring carbon monoxide emissions at idling speeds (Type 2 test)
+ - Appendix 2 Measurement of smoke opacity
+
+### ANNEX V Verifying emissions of crankcase gases (Type 3 test)
+
+### ANNEX VI Determination of evaporative emissions (Type 4 test)
+
+### ANNEX VII Verifying the durability of pollution control devices (Type 5 test)
+ - Appendix 1 Standard Bench Cycle (SBC)
+ - Appendix 2 Standard Diesel Bench Cycle (SDBC)
+ - Appendix 3 Standard Road Cycle (SRC)
+
+### ANNEX VIII Verifying the average exhaust emissions at low ambient temperatures (Type 6 test)
+
+### ANNEX IX Specifications of reference fuels
+
+### ANNEX X Emissions test procedure for hybrid electric vehicles (HEV)
+
+### ANNEX XI On-board diagnostics (OBD) for motor vehicles
+ - Appendix 1 Functional aspects of OBD systems
+ - Appendix 2 Essential characteristics of the vehicle family
+
+### ANNEX XII Determination of CO2 emissions, fuel consumption, electric energy consumption and electric range / 
+Type-approval of vehicles fitted with eco-innovations and determination of CO2 emissions and fuel consumption from N1 vehicles submitted to multi-stage type-approval
+
+### ANNEX XIII EC Type-approval of replacement pollution control devices as separate technical unit
+ - Appendix 1 Model information document
+ - Appendix 2 Model EC type-approval certificate   
+ - Appendix 3 Model EC type-approval mark    
+     
+### ANNEX XIV Access to vehicle OBD and vehicle repair and maintenance information    
+    - Appendix 1 Certificate of compliance    
+ 
+### ANNEX XV In-service conformity of vehicles type-approval under Directive 70/220/EC   
+ - Appendix 1 In-service conformity check    
+ - Appendix 2 Statistical procedure for in-service conformity testing   
+    
+### ANNEX XVI Requirements for vehicles that use a reagent for the exhaust aftertreatment system   
+   
+### ANNEX XVII Amendments to Regulation (EC) No 715/2007     
+    
+### ANNEX XVIIa Amendments to Regulation (EC) No 692/2008     
+
+### ANNEX XVIII Special Provisions Regarding Annex I to Council Directive 70/156/EEC / Amendments to Council Directive 2007/46/EC     
+
+### ANNEX XIX Special Provisions Regarding Annex III to Council Directive 70/156/EEC
+
+### ANNEX XX Measurement of net engine power
+
+### ANNEX XXI Type 1 emissions test procedures
