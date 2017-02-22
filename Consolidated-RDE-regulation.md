@@ -45,7 +45,7 @@ _Commission Regulation (EC) No 692/2008 of 18 July 2008 implementing and amendin
 - **RDE1** _Commission Regulation (EU) 2016/427 of 10 March 2016 amending Regulation (EC) No 692/2008 as regards emissions from light passenger and commercial vehicles (Euro 6)_ [Link to regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0427)         
 - **RDE2** _Commission Regulation (EU) 2016/646 of 20 April 2016 amending Regulation (EC) No 692/2008 as regards emissions from light passenger and commercial vehicles (Euro 6)_ [Link to regulation](http://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1487755932084&uri=CELEX:32016R0646)   
 
-**YET TO BE PUBLISHED - [Citing Link](http://europeanmemoranda.cabinetoffice.gov.uk/files/2017/01/170118_-_Real_Driving_Emissions_%281%29.pdf)** Commission Regulation (EU) 2017/xxx of xxx supplementing Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information, amending Directive 2007/46/EC of the European Parliament and of the Council, Commission Regulation (EC) No 692/2008 and Commission Regulation (EU) No 1230/2012 and repealing Regulation (EC) No 692/2008 
+**YET TO BE PUBLISHED - [Approximate contents](https://circabc.europa.eu/sd/a/98f3bec7-3077-4ba2-994f-cb6c2e8f2d0c/Proposal%20for%20Reg%20XXX-2016%20-%20TCMV%2015-03-2016.pdf)** Commission Regulation (EU) 2017/xxx of xxx supplementing Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information, amending Directive 2007/46/EC of the European Parliament and of the Council, Commission Regulation (EC) No 692/2008 and Commission Regulation (EU) No 1230/2012 and repealing Regulation (EC) No 692/2008 
        
 **RDE3**   
 _Commission Regulation (EU) …/… of XXX amending Commission Regulation (EU) 2017/xxx and Directive 2007/46/EC of the European Parliament and of the Council as regards real-driving emissions from light passenger and commercial vehicles (Euro 6)_    
@@ -57,10 +57,6 @@ _Commission Regulation (EU) …/… of XXX amending Commission Regulation (EU) 2
 The following corresponds to the consolidated 16/05/2016 version of the **Commission Regulation (EC) No 692/2008 of 18 July 2008 implementing and amending Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information** & text from the **RDE3**, highlighting only what is relative to RDE.
  
 ### Article 1. Subject matter     
-This Regulation lays down measures for the implementation of Articles 4, 5 and 8 of Regulation (EC) No 715/2007 that state:      
-- Article 4. Member States shall approve only vehicles that satisfy the requirements of this Directive.   
-- Article 5. The manufacturer is responsible to the approval authority for all aspects of the approval process and for ensuring conformity of production (CoP, that aims to ensure that each produced vehicle is in conformity with the approved type).   
-- Article 8. Member States may not grant any EC type-approval without first ensuring that the CoP have been duly and satisfactorily implemented. Member States shall grant an EC approval in respect of a type of vehicle which conforms to the particulars in the information folder and which meets the technical requirements specified by the relevant regulatory acts listed in Annex IV.
 
 ### Article 2. Definitions   
 For the purposes of this Regulation, the following definitions shall apply:   
@@ -119,10 +115,10 @@ Type-approval in accordance with Regulation (EC) No 715/2007 may only be issued 
 ### Article 6. Administrative provisions for EC type-approval of a vehicle with regard to emissions and access to vehicle repair and maintenance information
 ```
 The requirements of Regulation (EC) No 715/2007 shall be deemed to be met if all the following conditions are fulfilled:    
-(a) the requirements of [Article 3(10)](#article-3-requirements-for-type-approval) are met;    
-(b) the requirements of [Article 13](#article-13-access-to-vehicle-OBD-and-vehicle-repair-and-maintenance-information) of this Regulation are met;    
+(a) the requirements of Article 3(10) are met;    
+(b) the requirements of Article 13 of this Regulation are met;    
 (c) for vehicles type-approved to the requirements of the Euro 5 emission limits given in Table 1 of Annex I of  
-Regulation (EC) No 715/2007, the vehicle has been approved according to [UN/ECE Regulations No 83](https://publications.europa.eu/en/publication-detail/-/publication/2f8f0ce5-66fb-4a38-ae68-558ae1b04a5f/language-en),  
+Regulation (EC) No 715/2007, the vehicle has been approved according to UN/ECE Regulations No 83 (https://publications.europa.eu/en/publication-detail/-/publication/2f8f0ce5-66fb-4a38-ae68-558ae1b04a5f/language-en),  
 series of amendments 06, No 85, No 101, series of amendments 01 and in the case of compression ignition vehicles No 24 Part III, series of amendments 03;   
 (d) for vehicles type-approved to the requirements of the Euro 6 emission limits given in Table 2 of Annex I of   
 Regulation (EC) No 715/2007, the vehicle has been approved according to UN/ECE Regulations No 83, series of   
@@ -135,7 +131,6 @@ supplements) and in the case of compression ignition vehicles No 24 Part III, se
 ### Article 8. Conformity of production
 
 ### Article 9. In service conformity
-The in-service conformity measures shall be checked for a period of up to 5 years of age or 100 000 km, whichever is the sooner.
 
 ### Article 10. Pollution control devices
 
@@ -147,4 +142,25 @@ The in-service conformity measures shall be checked for a period of up to 5 year
 
 ### Article 14. Compliance with the obligations regarding access to vehicle OBD and vehicle repair and maintenance information
 
-### Article 15. Special requirements regarding type approval information
+### Article 15. Special requirements regarding type approval information / Transitional provisions   
+  
+**Note that this article differs from Regulation 692/2008 and the future Commission Regulation (EU) 2017/xxx. RDE3 ammends the text of Commission Regulation (EU) 2017/xxx (no yet officialy published).**
+  
+```diff
+- 4 a) the requirements of point 2.1 of Annex IIIA ("PEMS testing") with the exception of the requirements for the  
+- number of particles (PN) shall not apply   
+- 4 b?) Where a vehicle was type-approved in accordance with the requirements of Regulation (EC) 715/2007 and its   
+- implementing legislation prior to 1 September 2017 in the case of category M and category N1 class I vehicles,  
+- or prior to 1 September 2018 in the case of category N1 class II and III and category N2 vehicles, it shall not be  
+- considered as belonging to a new type for the purpose of the first subparagraph. The same shall apply also where  
+- new types are created out of the original type exclusively due to the application of the new type definition in  
+- Article 2(1) of this Regulation. In these cases, the application of this subparagraph shall be mentioned in  
+- Section II.5 Remarks of the EC-type-approval certificate, set out in Appendix 4 of Annex I to Regulation (EU) 2017/xxx, including a reference to the previous type-approval.   
+   
+- 7 Until 5 years and 4 months following the dates specified in Article 10(4) and (5) of Regulation (EC) 715/2007  
+- the requirements of Point 2.1 of Annex IIIA shall not apply to emission type-approvals according to Regulation  
+- (EC) 715/2007 granted to small volume manufacturers as defined in Article 2(32). However in the period between 3  
+- years and 5 years and 4 months following the dates specified in Article 10(4) and between 4 years and 5 years  
+- 4 months following the dates specified in Article 10(5) of Regulation (EC) 715/2007, small volume manufacturers  
+- shall monitor and report the RDE values of their vehicles.  
+```
