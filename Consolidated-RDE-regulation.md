@@ -51,223 +51,32 @@ _Commission Regulation (EU) …/… of XXX amending Commission Regulation (EU) 2
 [Annexes to RDE3 .docx version](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=Search.getPDF&ds_id=48924&version=4&AttLang=en&db_number=2&docType=DRAFT_MEASURE)   
     
 # Consolidated RDE regulation
+   
+**Commission Regulation (EC) No 692/2008 of 18 July 2008 implementing and amending Regulation (EC) No 715/2007 of the European Parliament and of the Council on type-approval of motor vehicles with respect to emissions from light passenger and commercial vehicles (Euro 5 and Euro 6) and on access to vehicle repair and maintenance information**
  
 **Article 1. Subject matter**     
-This Regulation lays down measures for the implementation of Articles 4, 5 and 8 of [Regulation (EC) No 715/2007](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2007:171:0001:0016:EN:PDF).   
+This Regulation lays down measures for the implementation of Articles 4, 5 and 8 of Regulation (EC) No 715/2007 that state:      
+- Article 4. Member States shall approve only vehicles that satisfy the requirements of this Directive.   
+- Article 5. The manufacturer is responsible to the approval authority for all aspects of the approval process and for ensuring conformity of production (CoP, that aims to ensure that each produced vehicle is in conformity with the approved type).   
+- Article 8. Member States may not grant any EC type-approval without first ensuring that the CoP have been duly and satisfactorily implemented. Member States shall grant an EC approval in respect of a type of vehicle which conforms to the particulars in the information folder and which meets the technical requirements specified by the relevant regulatory acts listed in Annex IV.
 
 **Article 2. Definitions**   
-
-For the purposes of this Regulation, the following definitions shall apply:   
-
-1. ‘vehicle type with regard to emissions and vehicle repair and maintenance information’ means a group of vehicles which do not differ in the following respects:       
-(a) the equivalent inertia determined in relation to the reference mass as provided for in paragraph 5.1 of Annex 4 of UN/ECE Regulation 83 (4);   
-(b) the engine and vehicle characteristics as set out in Appendix 3 of Annex I;    
     
-2. ‘EC type-approval of a vehicle with regard to emissions and vehicle repair and maintenance information’ means an EC type-approval of a vehicle with regard to its tailpipe emissions, crankcase emissions, evaporative emissions, fuel consumption and access to vehicle OBD and vehicle repair and maintenance information;   
-   
-3. ‘gaseous pollutants’ means the exhaust gas emissions of carbon monoxide, oxides of nitrogen, expressed in nitrogen dioxide (NO2) equivalent, and hydrocarbons with the following ratio:   
-(a) C1H1,89O0,016 for petrol (E5);    
-(b) C1H1,86O0,005 for diesel (B5);   
-(c) C1H2,525 for liquefied petroleum gas (LPG);  
-(d) CH4 for natural gas (NG) and biomethane;  
-(e) C1H2,74O0,385 for ethanol (E85);   
-   
-4. ‘starting aid’ means glow plugs, modifications to the injection timing and other devices which assist the engine to start without enrichment of the air/fuel mixture of the engine;   
-
-5. ‘engine capacity’ means either of the following:
-
-(a)
-	
-
-for reciprocating piston engines, the nominal engine swept volume;
-
-(b)
-	
-
-for rotary piston (Wankel) engines, double the nominal engine swept volume;
-
-6.
-	
-
-‘periodically regenerating system’ means catalytic converters, particulate filters or other pollution control devices that require a periodical regeneration process in less than 4 000 km of normal vehicle operation
-
-7.
-	
-
-‘original replacement pollution control device’ means a pollution control device or an assembly of pollution control devices whose types are indicated in Appendix 4 to Annex I to this Regulation but are offered on the market as separate technical units by the holder of the vehicle type-approval;
-
-8.
-	
-
-‘type of pollution control device’ means catalytic converters and particulate filters which do not differ in any of the following essential aspects:
-
-(a)
-	
-
-number of substrates, structure and material;
-
-(b)
-	
-
-type of activity of each substrate;
-
-(c)
-	
-
-volume, ratio of frontal area and substrate length;
-
-(d)
-	
-
-catalyst material content;
-
-(e)
-	
-
-catalyst material ratio;
-
-(f)
-	
-
-cell density;
-
-(g)
-	
-
-dimensions and shape;
-
-(h)
-	
-
-thermal protection;
-
-9.
-	
-
-‘mono fuel vehicle’ means a vehicle that is designed to run primarily on one type of fuel;
-
-10.
-	
-
-‘mono fuel gas vehicle’ means a mono fuel vehicle that primarily runs on LPG, NG/biomethane, or hydrogen but may also have a petrol system for emergency purposes or starting only, where the petrol tank does not contain more than 15 litres of petrol;
-
-11.
-	
-
-‘bi fuel vehicle’ means a vehicle with two separate fuel storage systems that can run part-time on two different fuels and is designed to run on only one fuel at a time;
-
-12.
-	
-
-‘bi fuel gas vehicle’ means a bi fuel vehicle that can run on petrol and also on either LPG, NG/biomethane or hydrogen;
-
-13.
-	
-
-‘flex fuel vehicle’ means a vehicle with one fuel storage system that can run on different mixtures of two or more fuels;
-
-14.
-	
-
-‘flex fuel ethanol vehicle’ means a flex fuel vehicle that can run on petrol or a mixture of petrol and ethanol up to an 85 % ethanol blend (E85);
-
-15.
-	
-
-‘flex fuel biodiesel vehicle’ means a flex fuel vehicle that can run on mineral diesel or a mixture of mineral diesel and biodiesel;
-
-16.
-	
-
-‘hybrid electric vehicle (HEV)’ means a vehicle that, for the purpose of mechanical propulsion, draws energy from both of the following on-vehicle sources of stored energy/power:
-
-(a)
-	
-
-a consumable fuel;
-
-(b)
-	
-
-battery, capacitor, flywheel/generator or other electrical energy/power storage device;
-
-17.
-	
-
-‘properly maintained and used’ means, for the purpose of a test vehicle, that such a vehicle satisfies the criteria for acceptance of a selected vehicle laid down in section 2 of Appendix 1 to Annex II;
-
-18.
-	
-
-‘emission control system’ means, in the context of the OBD system, the electronic engine management controller and any emission-related component in the exhaust or evaporative system which supplies an input to or receives an output from this controller;
-
-19.
-	
-
-‘malfunction indicator (MI)’ means a visible or audible indicator that clearly informs the driver of the vehicle in the event of a malfunction of any emission-related component connected to the OBD system, or of the OBD system itself;
-
-20.
-	
-
-‘malfunction’ means the failure of an emission-related component or system that would result in emissions exceeding the limits in section 3.3.2 of Annex XI or if the OBD system is unable to fulfil the basic monitoring requirements set out in Annex XI;
-
-21.
-	
-
-‘secondary air’ means the air introduced into the exhaust system by means of a pump or aspirator valve or other means that is intended to aid in the oxidation of HC and CO contained in the exhaust gas stream;
-
-22.
-	
-
-‘driving cycle’, in respect of vehicle OBD systems, consists of engine start-up, driving mode where a malfunction would be detected if present, and engine shut-off;
-
-23.
-	
-
-‘access to information’ means the availability of all vehicle OBD and vehicle repair and maintenance information, required for the inspection, diagnosis, servicing or repair of the vehicle.
-
-24.
-	
-
-‘deficiency’ means, in the context of the OBD system, that up to two separate components or systems which are monitored contain temporary or permanent operating characteristics that impair the otherwise efficient OBD monitoring of those components or systems or do not meet all of the other detailed requirements for OBD;
-
-25.
-	
-
-‘deteriorated replacement pollution control device’ means a pollution control device as defined in Article 3(11) of Regulation (EC) No 715/2007 that has been aged or artificially deteriorated to such an extent that it fulfils the requirements laid out in Section 1 to Appendix 1 to Annex XI of UN/ECE Regulation No 83;
-
-26.
-	
-
-‘vehicle OBD information’ means information relating to an on-board diagnostic system for any electronic system on the vehicle
-
-27.
-	
-
-‘reagent’ means any product other than fuel that is stored on-board the vehicle and is provided to the exhaust after-treatment system upon request of the emission control system;
-
-28.
-	
-
-‘mass of the vehicle in running order’ means the mass described in point 2.6 of Annex I to Directive 2007/46/EC;
-
-29.
-	
-
-‘engine misfire’ means lack of combustion in the cylinder of a positive ignition engine due to absence of spark, poor fuel metering, poor compression or any other cause;
-
-30.
-	
-
-‘cold start system or device’ means a system which temporarily enriches the air/fuel mixture of the engine thus assisting the engine to start;
-
-31.
-	
-
-‘power take-off operation or unit’ means an engine-driven output provision for the purposes of powering auxiliary, vehicle mounted, equipment;
-
-32.
-	
-
-‘small volume manufacturers’ means vehicle manufacturers whose worldwide annual production is less than 10 000 units.
-
+For the purposes of this Regulation, the following definitions shall apply:   
+```   
+- 41. real driving emissions (RDE) means the emissions of a vehicle under its normal conditions of use   
+- 42. portable emissions measurement system (PEMS) means a portable emissions measurement system meeting the requirements specified in Appendix 1 to Annex IIIA;     
+```
+```diff
++ 43. base emission strategy (BES) means an emission strategy that is active throughout the speed and load operating range of the vehicle unless an auxiliary emission strategy is activated;    
++ 44. auxiliary emission strategy (AES) means an emission strategy that becomes active and replaces or modifies a BES for a specific purpose and in response to a specific set of ambient or operating conditions and only remains operational as long as those conditions exist.   
+```
+```diff
+- 32. small volume manufacturer means a manufacturer whose worldwide annual production is less than 10 000 units for the year prior to the one for which the type approval is granted and:  
+- is not part of a group of connected manufacturers; or
+- is part of a group of connected manufacturers whose worldwide annual production is less than 10 000 units for the year prior to the one for which the type approval is granted; or
+- is part of a group of connected manufacturers but operates its own production facilities and own design centre   
+- 32a. own production facility means a manufacturing or assembly plant used by the manufacturer for the purpose of manufacturing or assembling new vehicles for that manufacturer, including, where relevant, vehicles which are intended for export   
+- 32b. own design centre means a facility in which the whole vehicle is designed and developed, and which is under the control and use of the manufacturer    
+- 32c. ultra-small-volume manufacturers means a small volume manufacturer which has registrations of less than 1 000 in the Community for the year prior to the one the type approval is granted
+```
