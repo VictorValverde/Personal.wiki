@@ -1,3 +1,14 @@
+**Used color code**    
+    
+  RDE1   
+   
+```diff
++ RDE2
+```
+```diff
+- RDE3
+```
+
 # 1. INTRODUCTION, DEFINITIONS AND ABBREVIATIONS
 ## 1.1. Introduction
 
