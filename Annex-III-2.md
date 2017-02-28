@@ -68,3 +68,21 @@ If the transfer function _TF(p<sub>1</sub>,…, p<sub>n</sub>)_ is amended, this
 Where:    
 —  _dp_ represents the integral over the entire space of the parameters _p<sub>i</sub>(i = 1,…,n)_    
 —  _Q(p<sub>1</sub>,…, p<sub>n</sub>)_, is the probability density of an event corresponding to the parameters _p<sub>i</sub>(i = 1,…,n)_ in real driving.   
+
+## 2.2. 
+
+The manufacturer shall confirm compliance with point 2.1 by completing the certificate set out in Appendix 9.
+
+## 2.3. 
+
+The RDE tests required by this Annex at type-approval and during the lifetime of a vehicle provide a presumption of conformity with the requirement set out in point 2.1. The presumed conformity may be reassessed by additional RDE tests.
+
+## 2.4.
+Member States shall ensure that vehicles can be tested with PEMS on public roads in accordance with the procedures under their own national law, while respecting local road traffic legislation and safety requirements.
+
+## 2.5.
+Manufacturers shall ensure that vehicles can be tested with PEMS by an independent party on public roads fulfilling the requirements of point 2.4, e.g. by making available suitable adapters for exhaust pipes, granting access to ECU signals and making the necessary administrative arrangements. 
+```diff
+- If the respective PEMS test is not required by this Regulation the manufacturer may charge a reasonable  
+- fee similar to the provision in Article 7(1) of Regulation (EC) No 715/2007
+```
