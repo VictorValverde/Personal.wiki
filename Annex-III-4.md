@@ -33,3 +33,11 @@ The RDE performance shall be demonstrated by testing vehicles on the road operat
 
 ## 4.4.
 If for a vehicle the collection of ECU data influences the vehicle's emissions or performance the entire PEMS test family to which the vehicle belongs as defined in Appendix 7 shall be considered as non-compliant. Such functionality shall be considered as a ‘defeat device’ as defined in Article 3(10) of Regulation (EC) No 715/2007.   
+
+## 4.5.
+```diff
+- In order to also assess emissions during trips in hot start, a certain number of vehicles per PEMS test  
+- family, specified in point 4.2.7 in Appendix 7, shall be tested without conditioning the vehicle as described  
+- in point 5.3, but with a warm engine.
+```
+```
