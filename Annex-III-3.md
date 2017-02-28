@@ -26,9 +26,6 @@ _M<sub>w,gas,d</sub> ≤ NTE<sub>pollutant</sub>_ and _M<sub>w,gas,d,U</sub> ≤
 #### 3.1.0.3.
 _M<sub>t</sub> ≤ NTE<sub>pollutant</sub>_ and _M<sub>u</sub> ≤ NTE<sub>pollutant</sub>_ with the definitions of point 2.1 of this Annex and point 4 of Appendix 7c.
 
-```diff
-+ 3.1.1. and 3.1.2. corresponding to the updated done in RDE2
-``` 
 ### 3.1.1.
 For type-approval, the exhaust mass flow shall be determined by measurement equipment functioning independently from the vehicle and no vehicle ECU data shall be used in this respect. Outside the type-approval context, alternative methods to determine the exhaust mass flow can be used according to Appendix 2, Section 7.2.
 
