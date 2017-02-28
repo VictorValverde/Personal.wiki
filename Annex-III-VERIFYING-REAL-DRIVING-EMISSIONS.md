@@ -60,578 +60,166 @@ Exhaust, also referred to as exhaust gas, means the total of all gaseous and par
 
 ### 1.2.12. Exhaust emissions
 ```diff
-- Exhaust emissions means the tailpipe emissions of gaseous, solid and liquid compounds.
+- Exhaust emissions means the tailpipe emissions of gaseous, solid 
+- and liquid compounds.
 ```
-1.2.13.
-	
+### 1.2.13. Full scale
+Full scale means the full range of an analyser, flow-measuring instrument or sensor as specified by the equipment manufacturer. If a sub-range of the analyser, flow-measuring instrument or sensor is used for measurements, full scale shall be understood as the maximum reading.
+
+### 1.2.14. Hydrocarbon response factor
+Hydrocarbon response factor of a particular hydrocarbon species means the ratio between the reading of a flame ionisation detector and the concentration of the hydrocarbon species under consideration in the reference gas cylinder, expressed as ppmC<sub>1</sub>.
+
+### 1.2.15. Major maintenance
+Major maintenance means the adjustment, repair or replacement of an analyser, flow-measuring instrument or sensor that could affect the accuracy of measurements.
 
-‘Full scale’ means the full range of an analyser, flow-measuring instrument or sensor as specified by the equipment manufacturer. If a sub-range of the analyser, flow-measuring instrument or sensor is used for measurements, full scale shall be understood as the maximum reading.
-
-1.2.14.
-	
-
-‘Hydrocarbon response factor’ of a particular hydrocarbon species means the ratio between the reading of a FID and the concentration of the hydrocarbon species under consideration in the reference gas cylinder, expressed as ppmC1.
-
-1.2.15.
-	
-
-‘Major maintenance’ means the adjustment, repair or replacement of an analyser, flow-measuring instrument or sensor that could affect the accuracy of measurements.
-
-1.2.16.
-	
-
-‘Noise’ means two times the root mean square of ten standard deviations, each calculated from the zero responses measured at a constant recording frequency of at least 1,0 Hz during a period of 30 seconds.
-
-1.2.17.
-	
-
-‘Non-methane hydrocarbons’ (NMHC) means the total hydrocarbons (THC) excluding methane (CH4).
-
-1.2.18.
-	
-
-‘Particle number’ (PN) means as the total number of solid particles emitted from the vehicle exhaust as defined by the measurement procedure provided for by this Regulation for assessing the respective Euro 6 emission limit defined in Table 2 of Annex I to Regulation (EC) No 715/2007.
-
-1.2.19.
-	
-
-‘Precision’ means 2,5 times the standard deviation of 10 repetitive responses to a given traceable standard value.
-
-1.2.20.
-	
-
-‘Reading’ means the numerical value displayed by an analyser, flow-measuring instrument, sensor or any other measurement devise applied in the context of vehicle emission measurements.
-
-1.2.21.
-	
-
-‘Response time’ (t 90) means the sum of the delay time and the rise time.
-
-1.2.22.
-	
-
-‘Rise time’ means the time between the 10 per cent and 90 per cent response (t90 – t10) of the final reading.
-
-1.2.23.
-	
-
-‘Root mean square’ (x rms) means the square root of the arithmetic mean of the squares of values and defined as:
-
-image
-
-where:
-
-x
-	
-
-is the measured or calculated value
-
-n
-	
-
-is the number of values
-
-1.2.24.
-	
-
-‘Sensor’ means any measurement device that is not part of the vehicle itself but installed to determine parameters other than the concentration of gaseous and particle pollutants and the exhaust mass flow.
-
-1.2.25.
-	
-
-‘Span’ means the calibration of an analyser, flow-measuring instrument, or sensor so that it gives an accurate response to a standard that matches as closely as possible the maximum value expected to occur during the actual emissions test.
-
-1.2.26.
-	
-
-‘Span response’ means the mean response to a span signal over a time interval of at least 30 seconds.
-
-1.2.27.
-	
-
-‘Span response drift’ means the difference between the mean response to a span signal and the actual span signal that is measured at a defined time period after an analyser, flow-measuring instrument or sensor was accurately spanned.
-
-1.2.28.
-	
-
-‘Slope’ of a linear regression (a 1) means:
-
-image
-
-where:
-
-image
-	
-
-is the mean value of the reference parameter
-
-image
-	
-
-is the mean value of the parameter to be verified
-
-x i
-	
-
-is the actual value of the reference parameter
-
-y i
-	
-
-is the actual value of the parameter to be verified
-
-n
-	
-
-is the number of values
-
-1.2.29.
-	
-
-‘Standard error of estimate’ (SEE) means:
-
-image
-
-where:
-
-ý
-	
-
-is the estimated value of the parameter to be verified
-
-y i
-	
-
-is the actual value of the parameter to be verified
-
-x max
-	
-
-is the maximum actual value of the reference parameter
-
-n
-	
-
-is the number of values
-
-1.2.30.
-	
-
-‘Total hydrocarbons’ (THC) means the sum of all volatile compounds measurable by a flame ionisation detector (FID).
-
-1.2.31.
-	
-
-‘Traceable’ means the ability to relate a measurement or reading through an unbroken chain of comparisons to a known and commonly agreed standard.
-
-1.2.32.
-	
-
-‘Transformation time’ means the time difference between a change of concentration or flow (t 0) at the reference point and a system response of 50 per cent of the final reading (t 50).
-
-1.2.33.
-	
-
-‘Type of analyser’, also referred to as ‘analyser type’ means a group of analysers produced by the same manufacturer that apply an identical principle to determine the concentration of one specific gaseous component or the number of particles.
-
-1.2.34.
-	
-
-‘Type of exhaust mass flow meter’ means a group of exhaust mass flow meters produced by the same manufacturer that share a similar tube inner diameter and function on an identical principle to determine the mass flow rate of the exhaust gas.
-
-1.2.35.
-	
-
-‘Validation’ means the process of evaluating the correct installation and functionality of a Portable Emissions Measurement System and the correctness of exhaust mass flow rate measurements as obtained from one or multiple non-traceable exhaust mass flow meters or as calculated from sensors or ECU signals.
-
-1.2.36.
-	
-
-‘Verification’ means the process of evaluating whether the measured or calculated output of an analyser, flow-measuring instrument, sensor or signal agrees with a reference signal within one or more predetermined thresholds for acceptance.
-
-1.2.37.
-	
-
-‘Zero’ means the calibration of an analyser, flow-measuring instrument or sensor so that it gives an accurate response to a zero signal.
-
-1.2.38.
-	
-
-‘Zero response’ means the mean response to a zero signal over a time interval of at least 30 seconds.
-
-1.2.39.
-	
-
-‘Zero response drift’ means the difference between the mean response to a zero signal and the actual zero signal that is measured over a defined time period after an analyser, flow-measuring instrument or sensor has been accurately zero calibrated.
-
-1.3.   Abbreviations
-
-Abbreviations refer generically to both the singular and the plural forms of abbreviated terms.
-
-CH4
-	
-
-—
-	
-
-Methane
-
-CLD
-	
-
-—
-	
-
-Chemiluminescence Detector
-
-CO
-	
-
-—
-	
-
-Carbon Monoxide
-
-CO2
-	
-
-—
-	
-
-Carbon Dioxide
-
-CVS
-	
-
-—
-	
-
-Constant Volume Sampler
-
-DCT
-	
-
-—
-	
-
-Dual Clutch Transmission
-
-ECU
-	
-
-—
-	
-
-Engine Control Unit
-
-EFM
-	
-
-—
-	
-
-Exhaust mass Flow Meter
-
-FID
-	
-
-—
-	
-
-Flame Ionisation Detector
-
-FS
-	
-
-—
-	
-
-full scale
-
-GPS
-	
-
-—
-	
-
-Global Positioning System
-
-H2O
-	
-
-—
-	
-
-Water
-
-HC
-	
-
-—
-	
-
-Hydrocarbons
-
-HCLD
-	
-
-—
-	
-
-Heated Chemiluminescence Detector
-
-HEV
-	
-
-—
-	
-
-Hybrid Electric Vehicle
-
-ICE
-	
-
-—
-	
-
-Internal Combustion Engine
-
-ID
-	
-
-—
-	
-
-identification number or code
-
-LPG
-	
-
-—
-	
-
-Liquid Petroleum Gas
-
-MAW
-	
-
-—
-	
-
-Moving Average Window
-
-max
-	
-
-—
-	
-
-maximum value
-
-N2
-	
-
-—
-	
-
-Nitrogen
-
-NDIR
-	
-
-—
-	
-
-Non-Dispersive Infrared
-
-NDUV
-	
-
-—
-	
-
-Non-Dispersive Ultraviolet
-
-NEDC
-	
-
-—
-	
-
-New European Driving Cycle
-
-NG
-	
-
-—
-	
-
-Natural Gas
-
-NMC
-	
-
-—
-	
-
-Non-Methane Cutter
-
-NMC-FID
-	
-
-—
-	
-
-Non-Methane Cutter in combination with a Flame-Ionisation Detector
-
-NMHC
-	
-
-—
-	
-
-Non-Methane Hydrocarbons
-
-NO
-	
-
-—
-	
-
-Nitrogen Monoxide
-
-No
-	
-
-—
-	
-
-number
-
-NO2
-	
-
-—
-	
-
-Nitrogen Dioxide
-
-NOX
-	
-
-—
-	
-
-Nitrogen Oxides
-
-NTE
-	
-
-—
-	
-
-Not-to-exceed
-
-O2
-	
-
-—
-	
-
-Oxygen
-
-OBD
-	
-
-—
-	
-
-On-Board Diagnostics
-
-PEMS
-	
-
-—
-	
-
-Portable Emissions Measurement System
-
-PHEV
-	
-
-—
-	
-
-Plug-in Hybrid Electric Vehicle
-
-PN
-	
-
-—
-	
-
-particle number
-
-RDE
-	
-
-—
-	
-
-Real Driving Emissions
-
-SCR
-	
-
-—
-	
-
-Selective Catalytic Reduction
-
-SEE
-	
-
-—
-	
-
-Standard Error of Estimate
-
-THC
-	
-
-—
-	
-
-Total Hydrocarbons
-
-UN/ECE
-	
-
-—
-	
-
-United Nations Economic Commission for Europe
-
-VIN
-	
-
-—
-	
-
-Vehicle Identification Number
-
-WLTC
-	
-
-—
-	
-
-Worldwide harmonised light vehicles test cycle
-
-WWH-OBD
-	
-
-—
-	
-
-Worldwide Harmonised On-Board Diagnostics
+### 1.2.16. Noise
+Noise means two times the root mean square of ten standard deviations, each calculated from the zero responses measured at a constant recording frequency of at least 1,0 Hz during a period of 30 seconds.
+
+### 1.2.17. Non-methane hydrocarbons
+Non-methane hydrocarbons (NMHC) means the total hydrocarbons (THC) excluding methane (CH<sub>4</sub>).
+
+### 1.2.18. Particle number emissions
+```diff
+- Particle number emissions (PN) means the total number of solid particles emitted from the vehicle exhaust   
+- quantified according to the dilution, sampling and measurement methods as specified in Annex XXI.
+```
+### 1.2.19. Precision
+Precision means 2,5 times the standard deviation of 10 repetitive responses to a given traceable standard value.
+
+### 1.2.20. Reading
+Reading means the numerical value displayed by an analyser, flow-measuring instrument, sensor or any other measurement devise applied in the context of vehicle emission measurements.
+
+### 1.2.21. Response time
+Response time ( _t<sub>90</sub>_ ) means the sum of the delay time and the rise time.
+
+### 1.2.22. Rise time
+Rise time means the time between the 10 per cent and 90 per cent response ( _t<sub>90</sub>_ –  _t<sub>10</sub>_ ) of the final reading.
+
+### 1.2.23. Root mean square    
+Root mean square ( _x<sub>rms</sub>_ ) means the square root of the arithmetic mean of the squares of values and defined as:    
+![](https://github.com/VictorValverde/Personal/blob/Images/123-axis-intercept.jpg)   
+where:   
+_x_ is the measured or calculated value   
+_n_ is the number of values   
+
+### 1.2.24. Sensor
+Sensor means any measurement device that is not part of the vehicle itself but installed to determine parameters other than the concentration of gaseous and particle pollutants and the exhaust mass flow.
+
+### 1.2.25. Span
+```diff
+- Span means to adjust an instrument so that it gives a proper response to a calibration   
+- standard that represents between 75 per cent and 100 per cent of the maximum value in the  
+- instrument range or expected range of use
+```
+
+### 1.2.26. Span response
+Span response means the mean response to a span signal over a time interval of at least 30 seconds.
+
+### 1.2.27. Span response drift
+Span response drift means the difference between the mean response to a span signal and the actual span signal that is measured at a defined time period after an analyser, flow-measuring instrument or sensor was accurately spanned.
+
+### 1.2.28. Slope    
+Slope of a linear regression ( _a<sub>1</sub>_ ) means:       
+![](https://github.com/VictorValverde/Personal/blob/Images/1228_slope.jpg)   
+where:    
+is the mean value of the reference parameter   
+is the mean value of the parameter to be verified   
+_x<sub>i<sub>_ is the actual value of the reference parameter    
+_y<sub>i<sub>_ is the actual value of the parameter to be verified
+_n_ is the number of values
+
+### 1.2.29. Standard error of estimate
+Standard error of estimate (SEE) means:    
+![](https://github.com/VictorValverde/Personal/blob/Images/1229_SEE.jpg)   
+where:     
+_ý_ is the estimated value of the parameter to be verified      
+_y<sub>i<sub>_ is the actual value of the parameter to be verified    
+_x<sub>max<sub>_ is the maximum actual value of the reference parameter   
+_n_ is the number of values   
+
+### 1.2.30. Total hydrocarbons
+Total hydrocarbons (THC) means the sum of all volatile compounds measurable by a flame ionisation detector (FID).
+
+### 1.2.31. Traceable
+Traceable means the ability to relate a measurement or reading through an unbroken chain of comparisons to a known and commonly agreed standard.
+
+### 1.2.32. Transformation time
+Transformation time means the time difference between a change of concentration or flow ( _t<sub>0</sub>_ ) at the reference point and a system response of 50 per cent of the final reading ( _t<sub>50</sub>_ ).
+
+### 1.2.33. Type of analyser
+Type of analyser, also referred to as analyser type means a group of analysers produced by the same manufacturer that apply an identical principle to determine the concentration of one specific gaseous component or the number of particles.
+
+### 1.2.34. Type of exhaust mass flow meter
+Type of exhaust mass flow meter means a group of exhaust mass flow meters produced by the same manufacturer that share a similar tube inner diameter and function on an identical principle to determine the mass flow rate of the exhaust gas.
+
+### 1.2.35. Validation
+Validation means the process of evaluating the correct installation and functionality of a Portable Emissions Measurement System and the correctness of exhaust mass flow rate measurements as obtained from one or multiple non-traceable exhaust mass flow meters or as calculated from sensors or ECU signals.
+
+### 1.2.36. Verification
+Verification means the process of evaluating whether the measured or calculated output of an analyser, flow-measuring instrument, sensor or signal agrees with a reference signal within one or more predetermined thresholds for acceptance.
+
+### 1.2.37. Zero
+Zero means the calibration of an analyser, flow-measuring instrument or sensor so that it gives an accurate response to a zero signal.
+
+### 1.2.38. Zero response
+Zero response means the mean response to a zero signal over a time interval of at least 30 seconds.
+
+### 1.2.39. Zero response drift
+Zero response drift means the difference between the mean response to a zero signal and the actual zero signal that is measured over a defined time period after an analyser, flow-measuring instrument or sensor has been accurately zero calibrated.
+
+### 1.2.40. Off-vehicle charging hybrid electric vehicle
+Off-vehicle charging hybrid electric vehicle (OVC-HEV) means a hybrid electric vehicle that can be charged from an external source.
+
+### 1.2.41. Not off-vehicle charging hybrid electric vehicle
+Not off-vehicle charging hybrid electric vehicle (NOVC-HEV) means a vehicle with at least two different energy converters and two different energy storage systems that are used for the purpose of vehicle propulsion and that cannot be charged from an external source.
+ 
+## 1.3. Abbreviations
+   
+Abbreviations refer generically to both the singular and the plural forms of abbreviated terms.   
+   
+### CH4 - Methane
+### CLD - Chemiluminescence Detector
+### CO - Carbon Monoxide
+### CO<sub>2</sub> - Carbon Dioxide
+### CVS - Constant Volume Sampler
+### DCT - Dual Clutch Transmission
+### ECU - Engine Control Unit
+### EFM - Exhaust mass Flow Meter
+### FID - Flame Ionisation Detector
+### FS - full scale
+### GPS - Global Positioning System
+### H<sub>2</sub>O - Water
+### HC - Hydrocarbons
+### HCLD - Heated Chemiluminescence Detector
+### HEV - Hybrid Electric Vehicle
+### ICE - Internal Combustion Engine
+### ID - identification number or code
+### LPG - Liquid Petroleum Gas
+### MAW - Moving Average Window
+### max - maximum value
+### N<sub>2</sub> - Nitrogen
+### NDIR - Non-Dispersive Infrared
+### NDUV - Non-Dispersive Ultraviolet
+### NEDC - New European Driving Cycle
+### NG - Natural Gas
+### NMC - Non-Methane Cutter
+### NMC-FID - Non-Methane Cutter in combination with a Flame-Ionisation Detector
+### NMHC - Non-Methane Hydrocarbons
+### NO - Nitrogen Monoxide
+### No - number
+### NO<sub>2</sub> - Nitrogen Dioxide
+### NO<sub>x</sub> - Nitrogen Oxides
+### NTE - Not-to-exceed
+### O<sub>2</sub> - Oxygen
+### OBD - On-Board Diagnostics
+### PEMS - Portable Emissions Measurement System
+### PHEV - Plug-in Hybrid Electric Vehicle
+### PN - particle number
+### RDE - Real Driving Emissions
+### SCR - Selective Catalytic Reduction
+### SEE - Standard Error of Estimate
+### THC - Total Hydrocarbons
+### UN/ECE - United Nations Economic Commission for Europe
+### VIN - Vehicle Identification Number
+### WLTC - Worldwide harmonised light vehicles test cycle
+### WWH-OBD - Worldwide Harmonised On-Board Diagnostics
