@@ -4,7 +4,7 @@
 The test shall be conducted in accordance with Appendix 1 of this Annex.
 
 ## 9.2.
-The trip shall fulfil the requirements set out in points 4 to 8 (_ie, General requiremements, boundary conditions, trip requirements, operational requirements). 
+The trip shall fulfil the requirements set out in points 4 to 8 (_ie, General requiremements, boundary conditions, trip requirements, operational requirements, fuel, lubricant and reagent requirements_). 
 
 ## 9.3.
 It shall not be permitted to combine data of different trips or to modify or remove data from a trip.
