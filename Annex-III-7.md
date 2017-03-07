@@ -12,7 +12,7 @@
 # 7.   OPERATIONAL REQUIREMENTS
 
 ## 7.1.
-The trip shall be selected in such a way that the testing is uninterrupted and the data continuously recorded to reach the minimum test duration defined in point 6.10.
+The trip shall be selected in such a way that the testing is uninterrupted and the data continuously recorded to reach the minimum test duration defined in point [6.10](Annex-III-6#610).
 
 ## 7.2.
 Electrical power shall be supplied to the PEMS by an external power supply unit and not from a source that draws its energy either directly or indirectly from the engine of the test vehicle.
