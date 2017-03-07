@@ -18,7 +18,7 @@ The trip shall be selected in such a way that the testing is uninterrupted and t
 Electrical power shall be supplied to the PEMS by an external power supply unit and not from a source that draws its energy either directly or indirectly from the engine of the test vehicle.
 
 ## 7.3.
-The installation of the PEMS equipment shall be done in a way to influence the vehicle emissions or performance or both to the minimum extent possible. Care should be exercised to minimise the mass of the installed equipment and potential aerodynamic modifications of the test vehicle. The vehicle payload shall be in accordance with point 5.1.
+The installation of the PEMS equipment shall be done in a way to influence the vehicle emissions or performance or both to the minimum extent possible. Care should be exercised to minimise the mass of the installed equipment and potential aerodynamic modifications of the test vehicle. The vehicle payload shall be in accordance with point [5.1](Annex-III-5#51-vehicle-payload-and-test-mass).
 
 ## 7.4.
 RDE tests shall be conducted on working days as defined for the Union in Council Regulation (EEC, Euratom) No 1182/71 (54).
