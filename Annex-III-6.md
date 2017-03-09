@@ -85,3 +85,8 @@ The minimum distance of each operation: urban, rural and motorway, shall be 16 k
 - The average speed (including stops) during cold start period as defined in Appendix 4, point 4 shall be
 - between 15 and 40 km/h. The maximum speed during the cold start period shall not exceed 60 km/h.
 ```
+Cold start (Appendix 4, point 4) as defined in 
+```diff
+- RDE3
+```
+Cold start is the period from the first start of the combustion engine until the point when the combustion engine has run cumulatively for 5 min. If the coolant temperature is determined, the cold start period ends once the coolant has reached 343 K (70 °C) for the first time but no later than the point at which the combustion engine has run cumulatively for 5 min after initial engine start
