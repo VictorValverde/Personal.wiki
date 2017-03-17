@@ -1,0 +1,3 @@
+# 1. INTRODUCTION
+
+Due to their particular characteristics, PEMS tests are not required to be performed for each _vehicle type with regard to emissions and vehicle repair and maintenance information_ as defined in Article 2(1) of this Regulation, which is called in the following _vehicle emission type_. Several vehicle emission types may be put together by the vehicle manufacturer to form a _PEMS test family_ according to the requirements of point 3, which shall be validated according to the requirements of point 4.
