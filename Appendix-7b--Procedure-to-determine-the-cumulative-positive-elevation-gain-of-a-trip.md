@@ -42,3 +42,49 @@ This Appendix describes the procedure to determine the cumulative elevation gain
 # 3. GENERAL REQUIREMENTS
 
 The cumulative positive elevation gain of an RDE trip shall be determined based on three parameters: the instantaneous vehicle altitude _h<sub>GPS,i</sub>_ [m above sea level] as measured with the GPS, the instantaneous vehicle speed _v<sub>i</sub>_ [km/h] recorded at a frequency of 1 Hz and the corresponding time _t_ [s] that has passed since test start.
+
+# 4. CALCULATION OF CUMULATIVE POSITIVE ELEVATION GAIN
+
+## 4.1. General
+
+The cumulative positive elevation gain of an RDE trip shall be calculated as a three-step procedure, consisting of:   
+1. the screening and principle verification of data quality;
+1. the correction of instantaneous vehicle altitude data; and 
+1. the calculation of the cumulative positive elevation gain.
+
+## 4.2. Screening and principle verification of data quality
+
+The instantaneous vehicle speed data shall be checked for completeness. Correcting for missing data is permitted if gaps remain within the requirements specified in Point 7 of Appendix 4; else, the test results shall be voided.  
+The instantaneous altitude data shall be checked for completeness. Data gaps shall be completed by data interpolation. The correctness of interpolated data shall be verified by a topographic map. It is recommended to correct interpolated data if the following condition applies:
+   
+|h<sub>GPS</sub>(t) – h<sub>map</sub>(t)| > 40 m     
+    
+The altitude correction shall be applied so that:
+
+h(t) = hmap(t)
+
+where:
+
+h(t)
+	
+
+—
+	
+
+vehicle altitude after the screening and principle verification of data quality at data point t [m above sea level]
+
+hGPS(t)
+	
+
+—
+	
+
+vehicle altitude measured with GPS at data point t [m above sea level]
+
+hmap(t)
+	
+
+—
+	
+
+vehicle altitude based on topographic map at data point t [m above sea level].
