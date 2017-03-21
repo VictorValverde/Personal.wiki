@@ -65,26 +65,8 @@ h(t) = hmap(t)
 
 where:
 
-h(t)
-	
-
-—
-	
-
-vehicle altitude after the screening and principle verification of data quality at data point t [m above sea level]
-
-hGPS(t)
-	
-
-—
-	
-
-vehicle altitude measured with GPS at data point t [m above sea level]
-
-hmap(t)
-	
-
-—
-	
-
-vehicle altitude based on topographic map at data point t [m above sea level].
+|Symbol|Comment|
+|---|:---|
+|_h(t)_|vehicle altitude after the screening and principle verification of data quality at point t [m above sea level]|
+|_h<sub>map</sub>(t)_|vehicle altitude based on topographic map at data point t [m above sea level]|
+|_h<sub>GPS</sub>(t)_|vehicle altitude measured with GPS at data point t [m above sea level]|
