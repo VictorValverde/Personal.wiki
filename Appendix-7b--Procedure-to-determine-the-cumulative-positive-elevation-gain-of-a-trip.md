@@ -55,6 +55,11 @@ The cumulative positive elevation gain of an RDE trip shall be calculated as a t
 ## 4.2. Screening and principle verification of data quality
 
 The instantaneous vehicle speed data shall be checked for completeness. Correcting for missing data is permitted if gaps remain within the requirements specified in Point 7 of Appendix 4; else, the test results shall be voided.  
+
+|Point 7 of Appendix 4|
+|---|
+|The vehicle speed as determined by the GPS shall be checked for consistency by calculating and comparing the total trip distance with reference measurements obtained from either a sensor, the validated ECU or, alternatively, from a digital road network or topographic map. It is mandatory to correct GPS data for obvious errors, e.g. by applying a dead reckoning sensor, prior to the consistency check. The original and uncorrected data file shall be retained and any corrected data shall be marked. The corrected data shall not exceed an uninterrupted time period of 120 s or a total of 300 s. The total trip distance as calculated from the corrected GPS data shall deviate by no more than 4 % from the reference. If the GPS data do not meet these requirements and no other reliable speed source is available, the test results shall be voided.|
+
 The instantaneous altitude data shall be checked for completeness. Data gaps shall be completed by data interpolation. The correctness of interpolated data shall be verified by a topographic map. It is recommended to correct interpolated data if the following condition applies:
    
 |h<sub>GPS</sub>(t) – h<sub>map</sub>(t)| > 40 m     
