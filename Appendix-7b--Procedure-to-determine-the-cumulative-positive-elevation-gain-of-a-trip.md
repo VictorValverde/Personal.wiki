@@ -84,7 +84,7 @@ The altitude _h(0)_ at the start of a trip at _d(0)_ shall be obtained by GPS an
 
 The altitude correction shall be applied so that:
 
-_h<sub>corr<\sub>(t)_ = _h<sub>corr<\sub>(t-1)_
+_h<sub>corr</sub>(t)_ = _h<sub>corr</sub>(t-1)_
    
 where:   
 
@@ -95,4 +95,21 @@ where:
 |_v(t)_|vehicle speed of data point t [km/h].|
 |_h<sub>corr</sub>(t)_|corrected instantaneous vehicle altitude at data point t [m above sea level]|
 |_h<sub>corr</sub>(t-1)_|corrected instantaneous vehicle altitude at data point t-1 [m above sea level]|
+   
 Upon the completion of the correction procedure, a valid set of altitude data is established. This data set shall be used for the final calculation of the cumulative positive elevation gain as described in point 4.4.
+
+## 4.4. Final calculation of the cumulative positive elevation gain
+### 4.4.1. Establishment of a uniform spatial resolution
+
+The total distance _d<sub>tot<sub>_ [m] covered by a trip shall be determined as sum of the instantaneous distances _d<sub>i<sub>_. The instantaneous distance _d<sub>i<sub>_ shall be determined as:
+   
+![](https://github.com/VictorValverde/Personal/blob/Images/inst_distance.jpg)   
+   
+Where:
+   
+|Symbol|Comment|
+|---|:---|
+|_d<sub>i<sub>_|instantaneous distance [m]|
+|_v<sub>i<sub>_|instantaneous vehicle speed [km/h]|
+   
+The cumulative elevation gain shall be calculated from data of a constant spatial resolution of 1 m starting with the first measurement at the start of a trip _d(0)_. The discrete data points at a resolution of 1 m are referred to as way points, characterised by a specific distance value d (e.g., 0, 1, 2, 3 m…) and their corresponding altitude _h(d)_ [m above sea level].
