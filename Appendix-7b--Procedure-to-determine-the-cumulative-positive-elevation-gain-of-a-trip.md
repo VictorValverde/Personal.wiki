@@ -109,7 +109,45 @@ Where:
    
 |Symbol|Comment|
 |---|:---|
-|_d<sub>i<sub>_|instantaneous distance [m]|
-|_v<sub>i<sub>_|instantaneous vehicle speed [km/h]|
+|_d<sub>i</sub>_|instantaneous distance [m]|
+|_v<sub>i</sub>_|instantaneous vehicle speed [km/h]|
    
 The cumulative elevation gain shall be calculated from data of a constant spatial resolution of 1 m starting with the first measurement at the start of a trip _d(0)_. The discrete data points at a resolution of 1 m are referred to as way points, characterised by a specific distance value d (e.g., 0, 1, 2, 3 m…) and their corresponding altitude _h(d)_ [m above sea level].
+    
+The altitude of each discrete way point d shall be calculated through interpolation of the instantaneous altitude _hcorr(t)_ as:
+   
+![](https://github.com/VictorValverde/Personal/blob/Images/altitude_discrete_waypoints.jpg)   
+   
+Where:
+   
+|Symbol|Comment|
+|---|:---|
+|_h<sub>int</sub>(d)_|interpolated altitude at the discrete way point under consideration d [m above sea level]|
+|_h<sub>corr</sub>(0)_|corrected altitude directly before the respective way point d [m above sea level]|
+|_h<sub>corr</sub>(1)_|corrected altitude directly after the respective way point d [m above sea level]|
+|_d_|cumulative distance travelled until the discrete way point under consideration d [m]|
+|_d<sub>0</sub>_|cumulative distance travelled until the measurement located directly before the respective way point d [m]|
+|_d<sub>1</sub>_|cumulative distance travelled until the measurement located directly after the respective way point d [m].|
+
+### 4.4.2. Additional data smoothing
+The altitude data obtained for each discrete way point shall be smoothed by applying a two-step procedure; _da_ and _de_ denote the first and last data point respectively (Figure 1). The first smoothing run shall be applied as follows:    
+    
+|Formula|Range|
+|---|:---|
+|![](https://github.com/VictorValverde/Personal/blob/Images/rg00.jpg)| for d ≤ 200 m |
+|![](https://github.com/VictorValverde/Personal/blob/Images/rg01.jpg)| for 200 m < d < (de – 200 m) |
+|![](https://github.com/VictorValverde/Personal/blob/Images/rg02.jpg)| for d ≥ (de – 200 m) |
+| h<sub>int,sm,1</sub>(d) = h<sub>int,sm,1</sub>(d - 1m) + road<sub>grade,1</sub>(d)| for d = da + 1 to de|
+| h<sub>int,sm,1</sub>(da) = hint (da ) + road<sub>grade,1</sub>(da)|for da|
+
+Where: 
+   
+|Symbol|Comment|
+|---|:---|
+|_road<sub>grade,1</sub>(d)_|smoothed road grade at the discrete way point under consideration d after the first smoothing run [m/m]|
+|_h<sub>int</sub>(d)_|interpolated altitude at the discrete way point under consideration d [m above sea level]|
+|_h<sub>int,sm,1</sub>(d)_|smoothed interpolated altitude, after the first smoothing run at the discrete way point under consideration d [m above sea level]|
+|_d_|cumulative distance travelled at the discrete way point under consideration [m]|
+|_d<sub>a</sub>_|reference way point at distance of zero meters [m]|
+|_d<sub>e</sub>_|cumulative distance travelled until the last discrete way point [m]|
+
