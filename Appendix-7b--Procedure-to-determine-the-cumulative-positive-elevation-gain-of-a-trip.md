@@ -84,48 +84,15 @@ The altitude _h(0)_ at the start of a trip at _d(0)_ shall be obtained by GPS an
 
 The altitude correction shall be applied so that:
 
-hcorr(t) = hcorr (t-1)
+_h<sub>corr<\sub>(t)_ = _h<sub>corr<\sub>(t-1)_
+   
+where:   
 
-where:
-
-h(t)
-	
-
-—
-	
-
-vehicle altitude after the screening and principle verification of data quality at data point t [m above sea level]
-
-h(t-1)
-	
-
-—
-	
-
-vehicle altitude after the screening and principle verification of data quality at data point t-1 [m above sea level]
-
-v(t)
-	
-
-—
-	
-
-vehicle speed of data point t [km/h]
-
-hcorr(t)
-	
-
-—
-	
-
-corrected instantaneous vehicle altitude at data point t [m above sea level]
-
-hcorr(t-1)
-	
-
-—
-	
-
-corrected instantaneous vehicle altitude at data point t-1 [m above sea level].
-
+|Symbol|Comment|
+|---|:---|   
+|_h(t)_|vehicle altitude after the screening and principle verification of data quality at point t [m above sea level]|
+|_h(t-1)_|vehicle altitude after the screening and principle verification of data quality at point t-1 [m above sea level]|
+|_v(t)_|vehicle speed of data point t [km/h].|
+|_h<sub>corr</sub>(t)_|corrected instantaneous vehicle altitude at data point t [m above sea level]|
+|_h<sub>corr</sub>(t-1)_|corrected instantaneous vehicle altitude at data point t-1 [m above sea level]|
 Upon the completion of the correction procedure, a valid set of altitude data is established. This data set shall be used for the final calculation of the cumulative positive elevation gain as described in point 4.4.
